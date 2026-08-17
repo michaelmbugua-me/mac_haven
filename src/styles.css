@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Source+Sans+3:wght@400;600&display=swap');
+@import "tailwindcss";
+@source "./**/*.html";
+@source "./**/*.ts";
+
+@theme {
+  --color-movara-dark: #004037;
+  --color-movara-orange: #FF5A1F;
+  --color-movara-beige: #FDF8F5;
+  --color-movara-light-green: #006D5B;
+  --font-sans: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --color-brand-green: #01884E;
+  --color-brand-yellow: #f9ce32;
+  --color-text-dark: #1e1e1e;
+
+  /* LU Colors - Primary & Main Accent */
+  --color-lu-green: #01884E;
+  --color-lu-yellow: #f9ce32;
+  --color-lu-yellow-hover: #ffcb05;
+  
+  /* Green Variations */
+  --color-lu-green-muted: #387355;
+  --color-lu-green-mid: #327152;
+  --color-lu-green-light: #367352;
+  --color-lu-green-dark: #09452b;
+  --color-lu-green-deep: #002214;
+  
+  /* Aliases for convenience */
+  --color-lu-dark: #002214;
+  --color-lu-gold: #f9ce32;
+}
+
+@layer base {
+  body {
+    @apply font-sans m-0 p-0 text-text-dark;
+    font-family: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html {
+    @apply scroll-smooth;
+    @apply font-sans m-0 p-0 text-text-dark;
+  }
+}
+
+/* ===========================
+   Shared CSS Variables
+   =========================== */
+:root {
+  --green: #01884E;
+  --dark-green: #09452b;
+  --orange: #ff6a2a;
+  --cream: #fff3ee;
+  --peach: #fff2eb;
+  --soft: #fffbf9;
+  --text: #151515;
+  --ink: #19191b;
+  --muted: #737373;
+  --navy: #293f6d;
+}
+
+/* ===========================
+   Shared Component Host
+   =========================== */
+app-home,
+app-about,
+app-case-studies,
+app-contact {
+  display: block;
+}
+
+/* ===========================
+   Shared Page Container
+   =========================== */
+.home-page,
+.about-page,
+.case-page,
+.contact-page {
+  background: #ffffff;
+  color: var(--text);
+  font-family: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+  min-height: 100vh;
+}
+
+/* ===========================
+   Shared Button Styles
+   =========================== */
+.btn-base,
+.quote-button,
+.primary-button,
+.outline-button,
+.secondary-button,
+.form-submit,
+.email-capture button,
+.footer-subscribe button {
+  align-items: center;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 800;
+  justify-content: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.primary-button {
+  background: var(--color-brand-green);
+  color: #ffffff;
+  font-size: 20px;
+  min-height: 67px;
+  padding: 0 42px;
+}
+
+.primary-button.small {
+  font-size: 13px;
+  min-height: 42px;
+  padding: 0 24px;
+}
+
+.primary-button.dark {
+  background: #09452b;
+}
+
+.primary-button svg {
+  fill: currentColor;
+  height: 20px;
+  margin-right: 10px;
+  width: 20px;
+}
+
+.outline-button,
+.secondary-button {
+  border: 1px solid var(--orange);
+  color: var(--orange);
+}
+
+.outline-button {
+  min-height: 52px;
+  padding: 0 30px;
+}
+
+.secondary-button {
+  font-size: 16px;
+  min-height: 50px;
+  padding: 0 30px;
+}
+
+.form-submit {
+  background: var(--orange);
+  color: #ffffff;
+  font-size: 13px;
+  margin-top: 22px;
+  padding: 14px 24px;
+  width: 100%;
+}
+
+/* ===========================
+   Shared Pill / Badge
+   =========================== */
+.pill {
+  background: #fff8f5;
+  border-radius: 999px;
+  color: var(--orange);
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 28px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+}
+
+/* ===========================
+   Shared Section Heading
+   =========================== */
+.section-heading {
+  align-items: end;
+  display: flex;
+  gap: 36px;
+  justify-content: space-between;
+  margin-bottom: 88px;
+}
+
+.section-heading p {
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 18px;
+}
+
+.section-heading h2 {
+  font-size: clamp(40px, 3.35vw, 64px);
+  font-weight: 800;
+  line-height: 1.12;
+  margin: 0;
+}
+
+.section-heading span {
+  color: var(--muted);
+  display: block;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===========================
+   Shared Hero Section Styles
+   =========================== */
+.hero-section {
+  border-radius: 30px;
+  height: clamp(520px, 41.43vw, 800px);
+  margin: 0 clamp(24px, 4.16vw, 80px);
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-image,
+.hero-overlay {
+  inset: 0;
+  position: absolute;
+}
+
+
+.hero-overlay {
+  background: rgba(56, 115, 85, 0.85);
+}
+
+.hero-content {
+  color: #ffffff;
+  left: clamp(48px, 12vw, 226px);
+  max-width: 950px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-40%);
+}
+
+.eyebrow {
+  color: #d7a873;
+  font-size: 20px;
+  margin: 0 0 42px;
+  font-weight: 500;
+}
+
+.hero-content h1 {
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.1;
+  margin: 0 0 35px;
+}
+
+.hero-content > p:not(.eyebrow) {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0 0 48px;
+}
+
+.hero-actions {
+  align-items: center;
+  display: flex;
+  gap: 42px;
+}
+
+/* ===========================
+   Shared Stats Band Styles
+   =========================== */
+.stats-band {
+  align-items: center;
+  background: var(--cream, #fff3ee);
+  border-radius: 20px;
+  display: grid;
+  gap: 64px;
+  grid-template-columns: minmax(300px, 1fr) 1.5fr;
+  margin: 32px clamp(24px, 4.16vw, 80px) 32px;
+  padding: clamp(44px, 3.5vw, 66px) clamp(48px, 11.8vw, 226px);
+}
+
+.stats-band h2 {
+  font-size: clamp(20px, 1.4vw, 26px);
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.stats-band h2 span,
+.stats-list strong {
+  color: var(--orange, #ff6a2a);
+}
+
+.stats-list {
+  display: grid;
+  gap: clamp(32px, 4vw, 64px);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stats-list strong {
+  display: block;
+  font-size: clamp(28px, 2vw, 40px);
+  line-height: 1;
+  margin-bottom: 13px;
+}
+
+.stats-list p {
+  color: #7a7a7a;
+  font-size: 13px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+/* ===========================
+   Shared Responsive Styles
+   =========================== */
+@media (max-width: 1100px) {
+  .stats-band {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-section {
+    border-radius: 18px;
+    height: 560px;
+    margin: 0 16px;
+  }
+
+  .hero-content {
+    left: 28px;
+    max-width: calc(100% - 56px);
+    transform: translateY(-42%);
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .stats-band {
+    border-radius: 20px;
+    gap: 30px;
+    margin: 24px 16px 72px;
+    padding: 32px 28px;
+  }
+
+  .stats-list {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Marquee Animation */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+/* Custom Scrollbar for Testimonials */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.button {
+  align-items: center;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 700;
+  justify-content: center;
+  min-height: 44px!important;
+  padding: 0 24px;
+  white-space: nowrap;
+}

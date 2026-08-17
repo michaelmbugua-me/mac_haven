@@ -1,0 +1,8 @@
+{
+  "/wp-json": {
+    "target": "http://lukenyauni.local",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

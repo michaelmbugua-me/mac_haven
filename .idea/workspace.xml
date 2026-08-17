@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AIDiffSettings">
+    <option name="showAIDiff" value="false" />
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="gpt-5-mini" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a94f3214-67b7-4786-afb6-60fc5248bff3" name="Changes" comment="Add news section with dynamic content and styling">
+      <change afterPath="$PROJECT_DIR$/public/home/1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/6.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/co1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/co2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/co3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/co4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/co5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/cs1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/cs2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/cs3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/cs4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/home/cs5.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/.tsbuildinfo" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/angular-compiler.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/angular-compiler.db-lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/com.chrome.devtools.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_common.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_common.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_core.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_core.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_platform-browser.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_platform-browser.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_router.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/@angular_router.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/_metadata.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-4VEZ5ZRF.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-4VEZ5ZRF.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-737GOVBM.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-737GOVBM.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-H2SRQSE4.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-H2SRQSE4.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-HTCAEMEM.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/chunk-HTCAEMEM.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/leaflet.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/leaflet.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.angular/cache/21.2.9/portfoliowebsite/vite/deps/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.firebase/hosting.ZGlzdC9sdWtlbnlhX3VuaS9icm93c2Vy.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.firebase/hosting.ZGlzdC9wb3J0Zm9saW93ZWJzaXRlL2Jyb3dzZXI.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.firebase/hosting.cHVibGlj.cache" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.firebaserc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/firebase-hosting-merge.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/firebase-hosting-pull-request.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/playwright.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.checkmarxIgnored" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.checkmarxIgnoredTempList.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/copilotDiffState.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/lukenya_uni.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.junie/memory/errors.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.junie/memory/feedback.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.junie/memory/language.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.junie/memory/memory.version" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.junie/memory/tasks.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.vscode/.checkmarxDevAssistIgnored" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.vscode/.checkmarxIgnored" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/angular.json" beforeDir="false" afterPath="$PROJECT_DIR$/angular.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/3rdpartylicenses.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/_redirects" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/about-notebook.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero_bottom.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/1.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/2.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/3.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/4.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/agric.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/arrow.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/biz2.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/business.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/education.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/health.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/library.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/pagoda.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/academics/shade.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/application/form.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/application/form.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/application/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot10.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot10.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/bot_1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/chancellor.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/hero_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/hero_two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/linkedIn.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/pro_chancellor.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/board_of_trustees/vice_chancellor_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/accomodation.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/accomodation.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/calabash.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/culture_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/gallery_five.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/gallery_four.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/gallery_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/gallery_three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/gallery_two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/mess_life.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/mess_life.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/net.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/net.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/pool-player.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/campus-life/pool-video.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-2DLKRJBC.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-3AYBHTDK.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-3CYOC3VC.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-5VBUAQQ7.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-B2RVOQST.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-B2Y44GF5.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-BAZX7G42.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-BZGHS7Q4.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-CQGS7XH2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-DAJR6I3R.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-DEZS2SZB.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-EC3B7GNJ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-EDDIIRRF.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-EIAPGY72.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-G44YYK54.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-I7P3S37I.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-L6NSXLIB.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-LSBRR5Q2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-MILFFICX.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-MLU7BPTT.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-ODE7RMKD.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-PCTDVHYH.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-PXGWV6WK.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-SGAHBEGK.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-V3YWWCPK.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-W5CYIQL7.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-WXNZZ7EF.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-YIV5GIYG.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-YUY4R4DI.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-YWURK7E2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-ZNKG2QAJ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/contact/marker-icon-2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/contact/marker-icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/contact/marker-shadow.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/equirectangular/four.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/equirectangular/one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/equirectangular/three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/equirectangular/two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/fees_structure.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/five.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/four.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/graduant.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/graduation/video.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/Icon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/academy-cap.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/accommodation.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/arrow_left.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/arrow_right.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/below_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/buibui.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/graduate.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/home_bottom_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/home_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/internet.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/lukenya_logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/mess.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/news_main.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/news_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/news_three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/news_two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/news_update_one.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/seated_girls.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/smiler.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/soat.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/sob.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/sohs.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/world_class_facilities.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/library/book.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/library/library.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/main-JQKMYNIQ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/media/layers-2x-TBM42ERR.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/media/layers-55W3Q4RM.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/media/marker-icon-2V3QKKVC.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/2.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/3.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/4.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/5.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/6.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/7.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/Research.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/research_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/research/research_lens.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/social-media/fb.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/social-media/insta.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/social-media/x.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/social-media/youtube.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-LZZQCMMG.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/prerendered-routes.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/WP-INTEGRATION-STRATEGY.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/seed_graduation.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/wp-graduation-setup.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/wp-news-cpt-setup.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/wp-research-cpt-setup.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firebase.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/geojson/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/geojson/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/geojson/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/geojson/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/leaflet/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/leaflet/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/leaflet/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/@types/leaflet/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/CHANGELOG.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/images/layers-2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/images/layers.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/images/marker-icon-2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/images/marker-icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/images/marker-shadow.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet-src.esm.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet-src.esm.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet-src.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet-src.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/dist/leaflet.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/Leaflet.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/control/Control.Attribution.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/control/Control.Layers.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/control/Control.Scale.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/control/Control.Zoom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/control/Control.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/control/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Browser.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Class.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Class.leafdoc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Events.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Events.leafdoc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Handler.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/Util.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/core/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/DomEvent.DoubleTap.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/DomEvent.Pointer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/DomEvent.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/DomUtil.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/Draggable.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/PosAnimation.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/dom/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/LatLng.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/LatLngBounds.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/CRS.EPSG3395.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/CRS.EPSG3857.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/CRS.EPSG4326.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/CRS.Earth.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/CRS.Simple.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/CRS.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/crs/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/projection/Projection.LonLat.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/projection/Projection.Mercator.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/projection/Projection.SphericalMercator.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geo/projection/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geometry/Bounds.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geometry/LineUtil.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geometry/Point.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geometry/PolyUtil.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geometry/Transformation.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/geometry/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/images/layers.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/images/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/images/marker.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/DivOverlay.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/FeatureGroup.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/GeoJSON.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/ImageOverlay.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/Layer.Interactive.leafdoc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/Layer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/LayerGroup.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/Popup.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/SVGOverlay.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/Tooltip.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/VideoOverlay.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/marker/DivIcon.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/marker/Icon.Default.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/marker/Icon.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/marker/Marker.Drag.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/marker/Marker.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/marker/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/tile/GridLayer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/tile/TileLayer.WMS.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/tile/TileLayer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/tile/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Canvas.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Circle.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/CircleMarker.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Path.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Polygon.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Polyline.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Rectangle.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Renderer.getRenderer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/Renderer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/SVG.Util.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/SVG.VML.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/SVG.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/layer/vector/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/Map.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/Map.methodOptions.leafdoc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.BoxZoom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.DoubleClickZoom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.Drag.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.Keyboard.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.ScrollWheelZoom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.TapHold.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/handler/Map.TouchZoom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/leaflet/src/map/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/playwright.config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/1.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/2.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/3.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/4.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/agric.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/arrow.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/biz2.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/business.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/education.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/health.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/library.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/pagoda.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/academics/shade.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/application/form.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/application/form.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/application/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot10.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot10.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/bot_1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/chancellor.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/hero_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/hero_two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/linkedIn.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/pro_chancellor.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/board_of_trustees/vice_chancellor_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/accomodation.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/accomodation.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/calabash.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/culture_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/gallery_five.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/gallery_four.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/gallery_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/gallery_three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/gallery_two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/mess_life.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/mess_life.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/net.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/net.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/pool-player.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/campus-life/pool-video.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/equirectangular/four.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/equirectangular/one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/equirectangular/three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/equirectangular/two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/fees_structure.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/five.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/four.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/graduant.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/graduation/video.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/Icon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/academy-cap.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/accommodation.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/arrow_left.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/arrow_right.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/below_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/buibui.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/graduate.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/hero.webp" beforeDir="false" afterPath="$PROJECT_DIR$/public/home/hero.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/home_bottom_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/home_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/internet.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/lukenya_logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/mess.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/news_main.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/news_one.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/news_three.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/news_two.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/news_update_one.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/seated_girls.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/smiler.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/soat.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/sob.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/sohs.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/home/world_class_facilities.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/library/book.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/library/library.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/2.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/3.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/4.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/5.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/6.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/7.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/Research.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/research_hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/research/research_lens.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/social-media/fb.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/social-media/insta.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/social-media/x.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/social-media/youtube.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/populate-data.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.routes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.routes.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/about/about.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/about/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/about/about.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/academics.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/academics.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/academics.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/agriculture-natural-sciences/agriculture-natural-sciences.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/business-economics/business-economics.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/education-social-sciences/education-social-sciences.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/health-sciences/health-sciences.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/school-data.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/school-page/school-page.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/school-page/school-page.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/school-page/school-page.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/school.model.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/schools/shared-school.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/short-courses/short-courses.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/short-courses/short-courses.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/short-courses/short-courses.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/side-drawer/side-drawer.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/side-drawer/side-drawer.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/academics/side-drawer/side-drawer.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/application/form/application-form.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/application/form/application-form.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/application/form/application-form.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/application/overview/application-overview.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/application/overview/application-overview.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/application/overview/application-overview.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/board-of-trustees.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/board-of-trustees.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/board-of-trustees.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/chancellor/chancellor.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/chancellor/chancellor.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/chancellor/chancellor.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/pro-chancellor/pro-chancellor.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/pro-chancellor/pro-chancellor.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/pro-chancellor/pro-chancellor.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/vice-chancellor/vice-chancellor.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/vice-chancellor/vice-chancellor.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/board-of-trustees/vice-chancellor/vice-chancellor.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/culture-week/culture-week.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/culture-week/culture-week.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/culture-week/culture-week.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/life/campus-life.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/life/campus-life.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/life/campus-life.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/overview/overview.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/overview/overview.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/overview/overview.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/virtual-tour/virtual-tour.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/virtual-tour/virtual-tour.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/campus-life/virtual-tour/virtual-tour.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/graduation/item/graduation-item.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/graduation/item/graduation-item.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/graduation/item/graduation-item.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/graduation/list/graduation.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/graduation/list/graduation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/graduation/list/graduation.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/library/library.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/library/library.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/library/library.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/research/research.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/research/research.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/research/research.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/header/header.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/header/header.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/header/header.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/header/header.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/scholarship/scholarship-section.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/scholarship/scholarship-section.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/timeline-nav/timeline-nav.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/timeline-nav/timeline-nav.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/timeline-nav/timeline-nav.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/home.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/tests/home.spec.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/kelvinmbugua/Documents/NONWORK/l1" value="3EoIdmTbvI2MUw9u18Cwkh3b7bV" />
+      <entry key="_/Users/kelvinmbugua/Documents/NONWORK/lukenya_uni" value="3EaD18lAPA5YwcFganJxfwiY1HM" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="129" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="wp-backend" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.095777053772717" />
+      <entry key="MS500" value="4.487990613701543" />
+      <entry key="S2" value="7.365378253078797" />
+      <entry key="S5" value="10.24594147640336" />
+      <entry key="S10" value="13.366439869983006" />
+      <entry key="S30" value="19.610253417514226" />
+      <entry key="S60" value="23.248281493943086" />
+      <entry key="M2" value="25.90444292983152" />
+      <entry key="M5" value="29.19604464874299" />
+      <entry key="M10" value="35.846473467929215" />
+      <entry key="M15" value="43.31354639735728" />
+      <entry key="M30" value="62.673234580677956" />
+      <entry key="H1" value="88.07065313726511" />
+      <entry key="H2" value="112.78931849579088" />
+      <entry key="H4" value="136.38111766894033" />
+      <entry key="D1" value="240.76856841282674" />
+      <entry key="W1" value="1727.183763666069" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.313585582564106E-26" />
+      <entry key="MS500" value="7.462032115534514E-6" />
+      <entry key="S2" value="0.052265399994628925" />
+      <entry key="S5" value="0.3071041684825894" />
+      <entry key="S10" value="0.5541698011283087" />
+      <entry key="S30" value="0.8213866094859519" />
+      <entry key="S60" value="0.9063038176104992" />
+      <entry key="M2" value="0.9520133849992083" />
+      <entry key="M5" value="0.9917852261249883" />
+      <entry key="M10" value="1.0963659589596735" />
+      <entry key="M15" value="1.2176594050248486" />
+      <entry key="M30" value="1.4702201088021538" />
+      <entry key="H1" value="1.6864998221371374" />
+      <entry key="H2" value="1.8358668149545287" />
+      <entry key="H4" value="2.0450113936050593" />
+      <entry key="D1" value="3.8795742660725434" />
+      <entry key="W1" value="45.762452560527905" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.009189444917379" />
+      <entry key="MS500" value="4.437292615296185" />
+      <entry key="S2" value="7.361595138367372" />
+      <entry key="S5" value="10.435156812602473" />
+      <entry key="S10" value="13.80713506304302" />
+      <entry key="S30" value="20.371809098083563" />
+      <entry key="S60" value="24.120783672894238" />
+      <entry key="M2" value="26.838210538628378" />
+      <entry key="M5" value="30.179558307984347" />
+      <entry key="M10" value="36.93638772757227" />
+      <entry key="M15" value="44.52303232953415" />
+      <entry key="M30" value="64.13080439441468" />
+      <entry key="H1" value="89.74440195128577" />
+      <entry key="H2" value="114.6159254721703" />
+      <entry key="H4" value="138.42042745850685" />
+      <entry key="D1" value="244.64686558478905" />
+      <entry key="W1" value="1772.9458207807734" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EaD18lAPA5YwcFganJxfwiY1HM" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="gpt-5-mini" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.home.ts.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/kelvinmbugua/Documents/NONWORK/MacHaven&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.build.executor&quot;: &quot;Run&quot;,
+    &quot;npm.firebase:deploy.executor&quot;: &quot;Run&quot;,
+    &quot;npm.start.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/kelvinmbugua/Documents/NONWORK/MacHaven/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/app/features" />
+      <recent name="$PROJECT_DIR$/public" />
+      <recent name="$PROJECT_DIR$/public/research" />
+      <recent name="$PROJECT_DIR$/src/app/campus-life-module" />
+      <recent name="$PROJECT_DIR$/src/app/shared/scholarship" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/public/home" />
+      <recent name="$PROJECT_DIR$/public" />
+      <recent name="$PROJECT_DIR$/public/research" />
+      <recent name="$PROJECT_DIR$/public/library" />
+      <recent name="$PROJECT_DIR$/src/app/features/library" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.start">
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.start" />
+        <item itemvalue="npm.build" />
+        <item itemvalue="npm.firebase:deploy" />
+        <item itemvalue="npm.start" />
+        <item itemvalue="npm.firebase:deploy" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.8665.259" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a94f3214-67b7-4786-afb6-60fc5248bff3" name="Changes" comment="" />
+      <created>1780407568998</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780407568998</updated>
+      <workItem from="1780407570146" duration="2660000" />
+      <workItem from="1780471618518" duration="601000" />
+      <workItem from="1780653204189" duration="13815000" />
+      <workItem from="1780838588739" duration="15660000" />
+      <workItem from="1780932107780" duration="9323000" />
+      <workItem from="1781004432184" duration="1001000" />
+      <workItem from="1781008820946" duration="4426000" />
+      <workItem from="1781081613979" duration="7724000" />
+      <workItem from="1781156159771" duration="31520000" />
+      <workItem from="1781263734715" duration="347000" />
+      <workItem from="1781264146914" duration="524000" />
+      <workItem from="1781264700381" duration="288000" />
+      <workItem from="1781264996486" duration="1016000" />
+      <workItem from="1781524618785" duration="56725000" />
+      <workItem from="1781701210378" duration="28094000" />
+      <workItem from="1781849373296" duration="3285000" />
+      <workItem from="1781858716708" duration="5898000" />
+      <workItem from="1782134448159" duration="11416000" />
+      <workItem from="1782241003677" duration="9165000" />
+      <workItem from="1782477530519" duration="17329000" />
+      <workItem from="1782799137739" duration="597000" />
+      <workItem from="1782808095081" duration="6778000" />
+      <workItem from="1782835864574" duration="3363000" />
+      <workItem from="1782894765246" duration="4542000" />
+      <workItem from="1783058466032" duration="3212000" />
+      <workItem from="1783068632930" duration="1537000" />
+      <workItem from="1783582407646" duration="4552000" />
+      <workItem from="1783662670165" duration="6071000" />
+      <workItem from="1784043963884" duration="2655000" />
+      <workItem from="1784092151609" duration="9904000" />
+      <workItem from="1784279634007" duration="2951000" />
+      <workItem from="1785857599078" duration="28895000" />
+      <workItem from="1786523664484" duration="714000" />
+      <workItem from="1786547203866" duration="5277000" />
+      <workItem from="1786622788526" duration="13761000" />
+      <workItem from="1786961810382" duration="5657000" />
+      <workItem from="1786967986413" duration="2659000" />
+    </task>
+    <task id="LOCAL-00001" summary="Add news section with dynamic content and styling">
+      <option name="closed" value="true" />
+      <created>1784097921572</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1784097921572</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="LAST_COMMIT_MESSAGE" value="" />
+  </component>
+</project>

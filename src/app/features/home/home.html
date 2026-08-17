@@ -1,0 +1,27 @@
+<main class="home-page">
+  <section class="hero" aria-labelledby="hero-title">
+<!--    <p class="hero-kicker">Mac Haven Agency</p>-->
+    <h1 id="hero-title">Growth that doesn't guess.<br><em>It calculates.</em></h1>
+    <div class="hero-actions"><a class="pill-button" routerLink="/contact">Schedule a Strategy Call <span>→</span></a><a class="text-link" routerLink="/case-study">View Case Study</a></div>
+    <p class="hero-copy">Mac Haven combines data-driven strategy with premium creative to build brands that don't just grow<br class="desktop-break"> they lead. We create marketing that drives visibility, bookings, and measurable business growth.</p>
+  </section>
+
+  <section class="intro-media" aria-label="Data-driven growth"><img src="/home/hero.webp" alt="Marketing analytics dashboard on a laptop"></section>
+
+  <section class="services section-shell" aria-labelledby="services-title">
+    <div class="section-lead"><h2 id="services-title">Services built<br>for scale</h2><p>Every service is built to compound over time.<br>We focus on systems that drive consistent, scalable growth.<br>Not noise. Not vanity. Results.</p></div>
+    <div class="service-grid">@for (service of services; track service.title) {<article class="service-card"><img class="service-icon" [src]="service.icon" [alt]="service.title + ' icon'"><h3>{{ service.title }}</h3><p>{{ service.description }}</p></article>}</div>
+  </section>
+
+  <section class="client-strip section-shell" aria-label="Trusted by brands"><p>Trusted by the world's<br>biggest brands</p><div><img src="/home/co1.svg" alt="Hotel Sapphire logo"><img src="/home/co2.svg" alt="Mira Heights Suites logo"><img src="/home/co3.svg" alt="Mombasa Resort logo"><img src="/home/co4.svg" alt="Mombasa Tourism Council logo"><img src="/home/co5.svg" alt="Saltbush logo"></div></section>
+
+  <section class="case-studies section-shell" aria-labelledby="cases-title"><div class="center-heading"><h2 id="cases-title">Case Study Highlights.</h2><p>Real results for real businesses</p></div><div class="case-grid"><a class="case-card case-large" routerLink="/case-study"><img src="/home/cs1.png" alt="Hotel Sapphire project"><span><b>Hotel Sapphire</b><small>Results</small></span></a><a class="case-card case-tall" routerLink="/case-study"><img src="/home/cs2.png" alt="Mombasa Continental Resort project"><span><b>Mombasa Continental Resort</b><small>Results</small></span></a><a class="case-card" routerLink="/case-study"><img src="/home/cs3.png" alt="Kongoni House project"><span><b>Kongoni House</b><small>Results</small></span></a><a class="case-card" routerLink="/case-study"><img src="/home/cs4.png" alt="Saltbush and Binban project"><span><b>Saltbush &amp; Binban</b><small>Results</small></span></a><a class="case-card case-tall" routerLink="/case-study"><img src="/home/cs5.png" alt="Mira Heights Suites project"><span><b>Mira Heights Suites</b><small>Results</small></span></a></div></section>
+
+  <section class="testimonial section-shell"><blockquote>“They thoroughly analyze our industry and target audience, allowing them to develop customized campaigns that effectively reach and engage our customers. Their creative ideas and cutting-edge techniques have helped us stay ahead of the competition.”</blockquote><div class="testimonial-meta"><span class="avatar">MG</span><span><b>Mac Gitonga</b><small>Lead Partner: Mac Haven</small></span><div class="slider-controls"><button aria-label="Previous testimonial">←</button><small>01/05</small><button aria-label="Next testimonial">→</button></div></div></section>
+
+  <section class="faq section-shell"><div class="faq-copy"><h2>Digital Marketing FAQs</h2><p>As a leading digital marketing agency, we are dedicated to providing comprehensive educational resources and answering frequently asked questions to help our clients.</p><div><a class="outline-button" routerLink="/contact">More Questions</a><a class="text-link" routerLink="/contact">Contact Us</a></div></div><div class="faq-list">@for (faq of faqs; track faq) {<details><summary>{{ faq }} <span>+</span></summary><p>Digital marketing helps businesses reach and engage with a wider audience, generate leads, drive website traffic, and increase brand visibility.</p></details>}</div></section>
+
+  <section class="insights section-shell"><div class="section-lead"><h2>Digital Marketing &amp; SEO<br>Services That Grow Traffic &amp;<br>Increase Revenue</h2><div><p>We are the top digital marketing agency for branding, growth, and visibility. We offer a full range of services to help businesses improve their search engine rankings and drive more traffic to their websites.</p><a class="outline-button" routerLink="/services">See more</a></div></div><div class="insight-grid">@for (insight of insights; track insight.title) {<article class="insight-card"><span [class]="insight.color"></span><small>Featured</small><h3>{{ insight.title }}</h3><p>{{ insight.description }}</p><a routerLink="/services">→</a></article>}</div></section>
+
+  <section class="final-cta section-shell"><h2>Ready to work with us?</h2><a class="pill-button" routerLink="/contact">Get Started <span>→</span></a></section>
+</main>
