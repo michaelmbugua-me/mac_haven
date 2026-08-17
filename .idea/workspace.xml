@@ -571,61 +571,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.095777053772717" />
-      <entry key="MS500" value="4.487990613701543" />
-      <entry key="S2" value="7.365378253078797" />
-      <entry key="S5" value="10.24594147640336" />
-      <entry key="S10" value="13.366439869983006" />
-      <entry key="S30" value="19.610253417514226" />
-      <entry key="S60" value="23.248281493943086" />
-      <entry key="M2" value="25.90444292983152" />
-      <entry key="M5" value="29.19604464874299" />
-      <entry key="M10" value="35.846473467929215" />
-      <entry key="M15" value="43.31354639735728" />
-      <entry key="M30" value="62.673234580677956" />
-      <entry key="H1" value="88.07065313726511" />
-      <entry key="H2" value="112.78931849579088" />
-      <entry key="H4" value="136.38111766894033" />
-      <entry key="D1" value="240.76856841282674" />
-      <entry key="W1" value="1727.183763666069" />
+      <entry key="MS100" value="1.3949712145692312" />
+      <entry key="MS500" value="2.9671632351504176" />
+      <entry key="S2" value="4.143697722985152" />
+      <entry key="S5" value="5.276415604245547" />
+      <entry key="S10" value="6.168955157807258" />
+      <entry key="S30" value="15.498760405236503" />
+      <entry key="S60" value="33.8461151319757" />
+      <entry key="M2" value="57.32350352317923" />
+      <entry key="M5" value="83.91668911581948" />
+      <entry key="M10" value="100.77872883898705" />
+      <entry key="M15" value="111.90131673914426" />
+      <entry key="M30" value="135.34036442843228" />
+      <entry key="H1" value="163.37195667766102" />
+      <entry key="H2" value="189.94176808133648" />
+      <entry key="H4" value="214.72171554551824" />
+      <entry key="D1" value="320.3210424977495" />
+      <entry key="W1" value="1806.7738363519518" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.313585582564106E-26" />
-      <entry key="MS500" value="7.462032115534514E-6" />
-      <entry key="S2" value="0.052265399994628925" />
-      <entry key="S5" value="0.3071041684825894" />
-      <entry key="S10" value="0.5541698011283087" />
-      <entry key="S30" value="0.8213866094859519" />
-      <entry key="S60" value="0.9063038176104992" />
-      <entry key="M2" value="0.9520133849992083" />
-      <entry key="M5" value="0.9917852261249883" />
-      <entry key="M10" value="1.0963659589596735" />
-      <entry key="M15" value="1.2176594050248486" />
-      <entry key="M30" value="1.4702201088021538" />
-      <entry key="H1" value="1.6864998221371374" />
-      <entry key="H2" value="1.8358668149545287" />
-      <entry key="H4" value="2.0450113936050593" />
-      <entry key="D1" value="3.8795742660725434" />
-      <entry key="W1" value="45.762452560527905" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.919843743942871E-128" />
+      <entry key="S2" value="1.407074811911453E-32" />
+      <entry key="S5" value="1.816882640783395E-13" />
+      <entry key="S10" value="4.2624906343397255E-7" />
+      <entry key="S30" value="0.0075258313062474816" />
+      <entry key="S60" value="0.0867515493191082" />
+      <entry key="M2" value="0.2945403303906843" />
+      <entry key="M5" value="0.6203236237828019" />
+      <entry key="M10" value="0.867073444984773" />
+      <entry key="M15" value="1.0413404125218941" />
+      <entry key="M30" value="1.3596145581093175" />
+      <entry key="H1" value="1.6218213884559332" />
+      <entry key="H2" value="1.8003192844704548" />
+      <entry key="H4" value="2.0251160373152235" />
+      <entry key="D1" value="3.8732580610551346" />
+      <entry key="W1" value="45.75180165271388" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.009189444917379" />
-      <entry key="MS500" value="4.437292615296185" />
-      <entry key="S2" value="7.361595138367372" />
-      <entry key="S5" value="10.435156812602473" />
-      <entry key="S10" value="13.80713506304302" />
-      <entry key="S30" value="20.371809098083563" />
-      <entry key="S60" value="24.120783672894238" />
-      <entry key="M2" value="26.838210538628378" />
-      <entry key="M5" value="30.179558307984347" />
-      <entry key="M10" value="36.93638772757227" />
-      <entry key="M15" value="44.52303232953415" />
-      <entry key="M30" value="64.13080439441468" />
-      <entry key="H1" value="89.74440195128577" />
-      <entry key="H2" value="114.6159254721703" />
-      <entry key="H4" value="138.42042745850685" />
-      <entry key="D1" value="244.64686558478905" />
-      <entry key="W1" value="1772.9458207807734" />
+      <entry key="MS100" value="1.228300655471551" />
+      <entry key="MS500" value="2.920180175474401" />
+      <entry key="S2" value="4.12912070658368" />
+      <entry key="S5" value="5.269284464398995" />
+      <entry key="S10" value="6.164485511194486" />
+      <entry key="S30" value="15.49997442174494" />
+      <entry key="S60" value="33.92369543852954" />
+      <entry key="M2" value="57.607936654174864" />
+      <entry key="M5" value="84.5295313284493" />
+      <entry key="M10" value="101.6394404069231" />
+      <entry key="M15" value="112.93480253047838" />
+      <entry key="M30" value="136.68783511017966" />
+      <entry key="H1" value="164.98129011961805" />
+      <entry key="H2" value="191.73289301099524" />
+      <entry key="H4" value="216.74112833088026" />
+      <entry key="D1" value="324.1930159949402" />
+      <entry key="W1" value="1852.5252412860225" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -665,7 +665,7 @@
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
     &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/kelvinmbugua/Documents/NONWORK/MacHaven&quot;,
@@ -822,7 +822,7 @@
       <workItem from="1786547203866" duration="5277000" />
       <workItem from="1786622788526" duration="13761000" />
       <workItem from="1786961810382" duration="5657000" />
-      <workItem from="1786967986413" duration="2659000" />
+      <workItem from="1786967986413" duration="2985000" />
     </task>
     <task id="LOCAL-00001" summary="Add news section with dynamic content and styling">
       <option name="closed" value="true" />
