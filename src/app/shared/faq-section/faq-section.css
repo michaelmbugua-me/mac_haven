@@ -1,0 +1,15 @@
+:host { display: block; }
+
+.faq { background: #fff; border-radius: 16px; display: grid; gap: 70px; grid-template-columns: 1fr 1fr; margin-bottom: 78px; padding-bottom: 38px; padding-top: 38px; }
+.faq h2 { font-size: clamp(24px, 3vw, 34px); font-weight: 500; letter-spacing: -.075em; margin: 0 0 13px; }
+.faq-copy > p { color: #5b9485; font-size: 16px; line-height: 1.65; }
+.faq-copy > div { align-items: center; display: flex; gap: 28px; margin-top: 25px; }
+.faq-list details { border-bottom: 1px solid #ccd9d5; padding: 16px 0; }
+.faq-list summary { cursor: pointer; font-size: 16px; list-style: none; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary span { float: right; font-size: 16px; font-weight: 300; }
+.faq-list details p { color: #6a978c; font-size: 8px; line-height: 1.5; margin: 16px 18px 2px 0; }
+
+@media (max-width: 700px) {
+  .faq { gap: 24px; grid-template-columns: 1fr; padding: 28px 20px; }
+}

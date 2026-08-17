@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { FaqSectionComponent } from '../../shared/faq-section/faq-section';
 
 interface ServiceItem {
   icon: string;
@@ -10,7 +11,7 @@ interface ServiceItem {
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, FaqSectionComponent],
   templateUrl: './home.html',
   styleUrl: './home.css'
 })
@@ -22,13 +23,6 @@ export class HomeComponent {
     { icon: '/home/4.svg', title: 'Content Marketing', description: 'We combine human creativity with AI-assisted workflows to produce high-quality content faster, while maintaining quality, authenticity, and brand consistency.' },
     { icon: '/home/5.svg', title: 'Brand Strategy', description: 'Strong brands don’t happen by chance. We help define your brands identity, positioning, messaging, and visual direction to create a consistent experience that builds trust and sets you apart.' },
     { icon: '/home/6.svg', title: 'Web Design & Development', description: 'Your website should be your hardest-working sales tool. We build fast, responsive, and conversion-focused websites that turn visitors into customers.' }
-  ];
-
-  readonly faqs = [
-    'How can digital marketing help my business?',
-    'How can digital marketing help improve my website’s visibility?',
-    'How long does it take to see results from digital marketing efforts?',
-    'How do you measure the success of digital marketing campaigns?'
   ];
 
   readonly insights = [

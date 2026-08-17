@@ -1,0 +1,18 @@
+<section class="faq section-shell" aria-labelledby="faq-title">
+  <div class="faq-copy">
+    <h2 id="faq-title">Digital Marketing FAQs</h2>
+    <p>As a leading digital marketing agency, we are dedicated to providing comprehensive educational resources and answering frequently asked questions to help our clients.</p>
+    <div>
+      <a class="outline-button" routerLink="/contact">More Questions</a>
+      <a class="text-link" routerLink="/contact">Contact Us</a>
+    </div>
+  </div>
+  <div class="faq-list">
+    @for (faq of faqs; track faq) {
+      <details>
+        <summary>{{ faq }} <span>+</span></summary>
+        <p>Digital marketing helps businesses reach and engage with a wider audience, generate leads, drive website traffic, and increase brand visibility.</p>
+      </details>
+    }
+  </div>
+</section>

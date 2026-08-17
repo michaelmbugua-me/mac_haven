@@ -9,12 +9,12 @@
       <a class="nav-link" routerLink="/case-study" routerLinkActive="active">Case Study</a>
       <a class="nav-link" routerLink="/contact" routerLinkActive="active">Contact</a>
     </nav>
-    <div class="nav-actions"><a class="nav-cta desktop-only" routerLink="/contact">Start a conversation</a><button type="button" (click)="toggleMenu()" class="mobile-toggle" aria-label="Toggle menu"><svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 8h16M4 12h16M4 16h16" /></svg></button></div>
+    <div class="nav-actions"><a class="nav-cta desktop-only" routerLink="/contact">Contact Us</a><button type="button" (click)="toggleMenu()" class="mobile-toggle" aria-label="Toggle menu"><svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 8h16M4 12h16M4 16h16" /></svg></button></div>
   </div>
 </div>
 <div [class.hidden]="!isMenuOpen" class="mobile-menu-overlay animate-fadeIn">
   <button (click)="toggleMenu()" class="close-menu" aria-label="Close menu">×</button>
   <div class="mobile-menu-content"><div class="mobile-logo"><img src="/logo.svg" alt="Mac Haven Agency"></div><nav class="mobile-nav">
     <a routerLink="/" (click)="isMenuOpen = false">Home</a><a routerLink="/about" (click)="isMenuOpen = false">About Us</a><a routerLink="/services" (click)="isMenuOpen = false">Services</a><a routerLink="/case-study" (click)="isMenuOpen = false">Case Study</a><a routerLink="/contact" (click)="isMenuOpen = false">Contact</a>
-  </nav><a routerLink="/contact" class="mobile-cta" (click)="isMenuOpen = false">Start a conversation</a></div>
+  </nav><a routerLink="/contact" class="mobile-cta" (click)="isMenuOpen = false">Contact Us</a></div>
 </div>

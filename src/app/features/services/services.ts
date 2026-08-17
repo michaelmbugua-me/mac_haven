@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { FaqSectionComponent } from '../../shared/faq-section/faq-section';
 
 interface ServiceItem { number: string; title: string; description: string; image: string; }
 interface ProcessItem { number: string; title: string; description: string; icon: string; }
@@ -7,18 +8,18 @@ interface ProcessItem { number: string; title: string; description: string; icon
 @Component({
   selector: 'app-services',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, FaqSectionComponent],
   templateUrl: './services.html',
   styleUrl: './services.css'
 })
 export class ServicesComponent {
   readonly services: ServiceItem[] = [
-    { number: '01', title: 'Performance Marketing', description: 'Turn every campaign into an opportunity for growth.', image: '/home/internet.webp' },
-    { number: '02', title: 'Social Media Marketing', description: 'Build a brand people remember and engage with.', image: '/campus-life/culture_one.webp' },
-    { number: '03', title: 'Brand Strategy', description: 'Create a brand with clarity, purpose, and direction.', image: '/about/hero.webp' },
-    { number: '04', title: 'Content Marketing', description: 'Create content that builds trust and drives action.', image: '/academics/library.jpg' },
-    { number: '05', title: 'SEO Strategy', description: 'Make your business easier to discover.', image: '/research/research_lens.webp' },
-    { number: '06', title: 'Web Design & Development', description: 'Build digital experiences that convert.', image: '/home/home_bottom_hero.webp' }
+    { number: '01', title: 'Performance Marketing', description: 'Turn every campaign into an opportunity for growth.', image: '/services/1.jpg' },
+    { number: '02', title: 'Social Media Marketing', description: 'Build a brand people remember and engage with.', image: '/services/2.jpg' },
+    { number: '03', title: 'Brand Strategy', description: 'Create a brand with clarity, purpose, and direction.', image: '/services/3.jpg' },
+    { number: '04', title: 'Content Marketing', description: 'Create content that builds trust and drives action.', image: '/services/4.jpg' },
+    { number: '05', title: 'SEO Strategy', description: 'Make your business easier to discover.', image: '/services/5.jpg' },
+    { number: '06', title: 'Web Design & Development', description: 'Build digital experiences that convert.', image: '/services/6.jpg' }
   ];
 
   readonly process: ProcessItem[] = [
@@ -28,10 +29,4 @@ export class ServicesComponent {
     { number: '04', title: 'Launch', description: 'We execute with precision across the right platforms, ensuring every campaign reaches the right audience.', icon: '▱' }
   ];
 
-  readonly faqs = [
-    'Why is digital marketing important for my business?',
-    'How can digital marketing help improve my website’s visibility?',
-    'How long does it take to see results from digital marketing efforts?',
-    'How do you measure the success of digital marketing campaigns?'
-  ];
 }
