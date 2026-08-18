@@ -11,20 +11,127 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a94f3214-67b7-4786-afb6-60fc5248bff3" name="Changes" comment="Cleanup One">
-      <change afterPath="$PROJECT_DIR$/public/case-study/sapphire.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/home/img.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-FDF6YUC4.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-FKDVKJOF.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-GLHZQXL6.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-OI4LBU7X.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-TZOPVCON.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/main-M3MZYDIQ.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/angular.json" beforeDir="false" afterPath="$PROJECT_DIR$/angular.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/3rdpartylicenses.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/_redirects" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/2.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/3.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/4.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/5.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/6.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/Finance mode.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/Remove red eye.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/Timeline.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/alex.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/dribbble.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/facebook-f.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/github.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/info_hero.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/metric-contour.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/mind_behind_work.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/oscar.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/twitter.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/case-study/1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/case-study/2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/case-study/3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/case-study/hero.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/case-study/sapphire.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-2XDGFALS.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-7WW6LH7S.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-BB36DSCM.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-D257HGF3.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-I2MCQTU7.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-KDS3DIMW.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-OYHYKTVD.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-P7KHW4E2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-QVYCWVQS.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-S2L2GAAY.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/contact/marker-icon-2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/contact/marker-icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/contact/marker-shadow.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/footer/fb.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/footer/insta.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/footer/linkedin.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/footer/twitter.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/general/3a52e4b4a36950329e8f961dba5a2a0972d8bba9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/general/arrow-right.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/general/bordered-arrow-green.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/general/bordered-arrow-white.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/2.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/3.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/4.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/5.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/6.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/co1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/co2.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/co3.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/co4.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/co5.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/cs1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/cs2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/cs3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/cs4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/cs5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/hero.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/home/img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/main-GVWDXAEQ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/Icon1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/Icon2.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/Icon3.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/Icon4.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/expectation-icon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/expectation_marker.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/hero.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/services/what_to_expect.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-LBWJ6PMZ.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/prerendered-routes.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/proxy.conf.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.spec.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/core/models/wp-models.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/core/services/wp-api.service.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/home/home.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/services/services.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/cta-faq/cta-faq.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/cta-faq/cta-faq.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/cta-faq/cta-faq.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/error-message/error-message.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/hero-section/hero-section.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/hero-section/hero-section.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/hero-section/hero-section.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/leadership-message-section/leadership-message-section.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/leadership-message-section/leadership-message-section.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/leadership-message-section/leadership-message-section.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/loading-spinner/loading-spinner.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/scholarship/scholarship-section.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/scholarship/scholarship-section.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/scholarship/scholarship-section.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/stats-band/stats-band.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/stats-band/stats-band.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/stats-band/stats-band.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/team-section/team-section.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/team-section/team-section.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/team-section/team-section.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/environments/environment.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/home.spec.ts" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,61 +162,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="5.760033069357507E-138" />
-      <entry key="MS500" value="3.5652090096391364E-28" />
-      <entry key="S2" value="1.3741092047677794E-7" />
-      <entry key="S5" value="0.0017997347386693443" />
-      <entry key="S10" value="0.04242328076551633" />
-      <entry key="S30" value="0.35070765071292814" />
-      <entry key="S60" value="0.7187814729141238" />
-      <entry key="M2" value="1.8969578830926699" />
-      <entry key="M5" value="5.8740939188411625" />
-      <entry key="M10" value="10.451162689970232" />
-      <entry key="M15" value="13.333922116306438" />
-      <entry key="M30" value="17.906541192454398" />
-      <entry key="H1" value="23.62803330193001" />
-      <entry key="H2" value="35.36324994100423" />
-      <entry key="H4" value="57.09042408936449" />
-      <entry key="D1" value="293.7548197716227" />
-      <entry key="W1" value="1817.0658856899224" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001980296842308" />
+      <entry key="S2" value="1.123668707208434" />
+      <entry key="S5" value="1.5734164567582698" />
+      <entry key="S10" value="2.220580340128981" />
+      <entry key="S30" value="4.067324645162714" />
+      <entry key="S60" value="5.930944898879012" />
+      <entry key="M2" value="8.466122645337926" />
+      <entry key="M5" value="11.860116438405306" />
+      <entry key="M10" value="13.682833410902123" />
+      <entry key="M15" value="14.67364748485847" />
+      <entry key="M30" value="19.710991755600443" />
+      <entry key="H1" value="34.418478225509844" />
+      <entry key="H2" value="58.604246482403084" />
+      <entry key="H4" value="91.34056581377698" />
+      <entry key="D1" value="339.4962365227191" />
+      <entry key="W1" value="1866.7235357176419" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.000029274417704" />
-      <entry key="MS500" value="1.1239645913422867" />
-      <entry key="S2" value="1.5933800003008582" />
-      <entry key="S5" value="1.827489516612386" />
-      <entry key="S10" value="2.07894429810538" />
-      <entry key="S30" value="2.8586891687497826" />
-      <entry key="S60" value="3.3382657821801294" />
-      <entry key="M2" value="3.8232919524264304" />
-      <entry key="M5" value="4.701920447252343" />
-      <entry key="M10" value="5.6160714909989204" />
-      <entry key="M15" value="6.239116405758196" />
-      <entry key="M30" value="7.27243146590473" />
-      <entry key="H1" value="8.262775133946072" />
-      <entry key="H2" value="9.442520705117474" />
-      <entry key="H4" value="10.89485478399235" />
-      <entry key="D1" value="19.655380461112436" />
-      <entry key="W1" value="63.586115030582214" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.925316196702402E-216" />
+      <entry key="S2" value="1.6778539303437793E-54" />
+      <entry key="S5" value="3.0895957557143543E-22" />
+      <entry key="S10" value="1.757724596094154E-11" />
+      <entry key="S30" value="2.600061436464531E-4" />
+      <entry key="S60" value="0.01612470600186103" />
+      <entry key="M2" value="0.12698309337018468" />
+      <entry key="M5" value="0.4380245477127131" />
+      <entry key="M10" value="0.6626095332007437" />
+      <entry key="M15" value="0.776116839888305" />
+      <entry key="M30" value="1.2473353946580312" />
+      <entry key="H1" value="2.8119977180572078" />
+      <entry key="H2" value="5.468419950273323" />
+      <entry key="H4" value="8.50595400925652" />
+      <entry key="D1" value="19.4760514078135" />
+      <entry key="W1" value="64.02751462146868" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.00803214010430757" />
-      <entry key="MS500" value="0.39631844935755706" />
-      <entry key="S2" value="1.1372800373079186" />
-      <entry key="S5" value="1.582535710153131" />
-      <entry key="S10" value="1.9761747686319378" />
-      <entry key="S30" value="3.145717725189137" />
-      <entry key="S60" value="4.0200812219853015" />
-      <entry key="M2" value="5.6956007001445785" />
-      <entry key="M5" value="10.55767796086259" />
-      <entry key="M10" value="16.052582370011116" />
-      <entry key="M15" value="19.560821045888474" />
-      <entry key="M30" value="25.170740045573016" />
-      <entry key="H1" value="31.884312058345476" />
-      <entry key="H2" value="44.7993477299945" />
-      <entry key="H4" value="67.97973175087762" />
-      <entry key="D1" value="313.4079753270438" />
-      <entry key="W1" value="1880.6513898959681" />
+      <entry key="MS100" value="1.8751335282561916E-14" />
+      <entry key="MS500" value="0.0018339889396093607" />
+      <entry key="S2" value="0.2868138570617335" />
+      <entry key="S5" value="1.0145147529253602" />
+      <entry key="S10" value="1.8531375369726621" />
+      <entry key="S30" value="3.8999773092874905" />
+      <entry key="S60" value="5.8464915831465145" />
+      <entry key="M2" value="8.529134777023554" />
+      <entry key="M5" value="12.263945448757344" />
+      <entry key="M10" value="14.325886299016267" />
+      <entry key="M15" value="15.436032051302401" />
+      <entry key="M30" value="20.950677847074815" />
+      <entry key="H1" value="37.22527637373166" />
+      <entry key="H2" value="64.06770927460887" />
+      <entry key="H4" value="99.84173248340518" />
+      <entry key="D1" value="358.9700351930747" />
+      <entry key="W1" value="1930.7504218368942" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -426,7 +533,7 @@
       <workItem from="1786547203866" duration="5277000" />
       <workItem from="1786622788526" duration="13761000" />
       <workItem from="1786961810382" duration="5657000" />
-      <workItem from="1786967986413" duration="23327000" />
+      <workItem from="1786967986413" duration="30331000" />
     </task>
     <task id="LOCAL-00001" summary="Add news section with dynamic content and styling">
       <option name="closed" value="true" />

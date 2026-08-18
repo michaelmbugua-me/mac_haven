@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "lukenya_uni": {
+    "mac_haven": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,15 +56,12 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
-          "options": {
-            "proxyConfig": "proxy.conf.json"
-          },
           "configurations": {
             "production": {
-              "buildTarget": "lukenya_uni:build:production"
+              "buildTarget": "mac_haven:build:production"
             },
             "development": {
-              "buildTarget": "lukenya_uni:build:development"
+              "buildTarget": "mac_haven:build:development"
             }
           },
           "defaultConfiguration": "development"

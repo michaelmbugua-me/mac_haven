@@ -2,8 +2,8 @@ import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FaqSectionComponent } from '../../shared/faq-section/faq-section';
 import { FinalCtaComponent } from '../../shared/final-cta/final-cta';
+import { ServiceItem } from '../../shared/models/service-item';
 
-interface ServiceItem { number: string; title: string; description: string; image: string; }
 interface ProcessItem { number: string; title: string; description: string; icon: string; }
 
 @Component({

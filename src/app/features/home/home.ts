@@ -2,12 +2,7 @@ import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FaqSectionComponent } from '../../shared/faq-section/faq-section';
 import { FinalCtaComponent } from '../../shared/final-cta/final-cta';
-
-interface ServiceItem {
-  icon: string;
-  title: string;
-  description: string;
-}
+import { ServiceItem } from '../../shared/models/service-item';
 
 @Component({
   selector: 'app-home',

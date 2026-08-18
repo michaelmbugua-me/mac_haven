@@ -391,9 +391,9 @@ app-contact {
 /* Shared marketing page styles */
 .section-shell {
   margin: 0 auto;
-  max-width: 1120px;
-  padding-left: 24px;
-  padding-right: 24px;
+  max-width: 1320px;
+  padding-left: 40px;
+  padding-right: 40px;
 }
 
 .pill-button {
@@ -447,12 +447,23 @@ app-contact {
 
 .intro-media {
   margin: 0 auto;
-  max-width: 1120px;
-  padding: 0 24px;
+  max-width: 1320px;
+  padding: 0 40px;
 }
 
 .intro-media img {
   border-radius: 17px;
   height: auto;
   width: 100%;
+}
+
+@media (max-width: 700px) {
+  .section-shell {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .intro-media {
+    padding: 0 24px;
+  }
 }
