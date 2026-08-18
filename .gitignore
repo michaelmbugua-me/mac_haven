@@ -7,3 +7,4 @@ node_modules/
 .pm2/
 dist/
 **/.DS_Store
+.firebase/

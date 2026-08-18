@@ -2,7 +2,7 @@
 .footer { background: #f8faf9; color: #163a31; font-family: 'Manrope', sans-serif; margin: 0 auto; max-width: 1320px; padding: 42px 40px 28px; }
 .footer-grid { display: grid; gap: 48px; grid-template-columns: minmax(260px, 2fr) repeat(3, minmax(100px, 1fr)); }
 .brand.light { align-items: center; display: inline-flex; text-decoration: none; }
-.brand.light img { display: block; height: auto; width: 170px; }
+.brand.light img { display: block; height: auto; width: 240px; }
 .footer-brand p { color: #629286; font-size: 16px; line-height: 24px; margin: 22px 0 18px; }
 .social-links { display: flex; gap: 8px; }
 .social-links a { align-items: center; color: #00755c; display: inline-flex; height: 32px; justify-content: center; text-decoration: none; width: 32px; }

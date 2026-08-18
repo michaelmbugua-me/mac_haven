@@ -33,7 +33,7 @@ export class AboutComponent {
   ];
 
   readonly team = [
-    { name: 'Oscar Mwaura', role: 'Digital Marketer', image: '/about/oscar.jpg' },
+    { name: 'Oscar Mwaura', role: 'Digital Marketer', image: '/about/oscar.webp' },
     { name: 'Tafari Mwangi', role: 'Lead Developer', image: '/about/alex.png' },
     { name: 'Jese Leos', role: 'Senior Front-end Developer', image: '' },
     { name: 'Leslie Livingston', role: 'Senior Front-end Developer', image: '' }

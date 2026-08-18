@@ -183,7 +183,7 @@
 }
 
 .case-card::after {
-    background: linear-gradient(transparent 25%, rgba(0, 0, 0, .88));
+    /*background: linear-gradient(transparent 25%, rgba(0, 0, 0, .88));*/
     content: '';
     inset: 0;
     position: absolute;
