@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FaqSectionComponent } from '../../shared/faq-section/faq-section';
+import { FinalCtaComponent } from '../../shared/final-cta/final-cta';
 
 interface ServiceItem {
   icon: string;
@@ -11,7 +12,7 @@ interface ServiceItem {
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [RouterLink, FaqSectionComponent],
+  imports: [RouterLink, FaqSectionComponent, FinalCtaComponent],
   templateUrl: './home.html',
   styleUrl: './home.css'
 })

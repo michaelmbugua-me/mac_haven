@@ -1,7 +1,44 @@
 <main class="contact-page">
-  <section class="contact-hero section-shell"><div class="contact-heading"><h1>Get in touch with us.<br>We're here to assist you.</h1><div class="social-rail" aria-label="Social links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="X">♥</a></div></div><form class="contact-form" aria-label="Contact form" #contactForm="ngForm" (ngSubmit)="submitForm()"><div class="form-grid"><label>Your Name<input type="text" name="name" [(ngModel)]="formData.name" required></label><label>Email Address<input type="email" name="email" [(ngModel)]="formData.email" required email></label><label>Phone Number (optional)<input type="tel" name="phone" [(ngModel)]="formData.phone"></label></div><label class="message-field">Message<textarea name="message" rows="4" [(ngModel)]="formData.message" required></textarea></label><button class="submit-button" type="submit" [disabled]="contactForm.invalid">{{ submitted ? 'Message Sent ✓' : 'Leave us a Message →' }}</button></form></section>
+    <section class="contact-hero section-shell">
+        <div class="contact-heading"><h1>Get in touch with us.<br>We're here to assist you.</h1>
+            <div aria-label="Social links" class="social-rail">
+                <a aria-label="Facebook" href="#"><img src="/footer/fb.svg" alt=""></a>
+                <a aria-label="Instagram" href="#"><img src="/footer/insta.svg" alt=""></a>
+                <a aria-label="Twitter" href="#"><img src="/footer/twitter.svg" alt=""></a>
+            </div>
+        </div>
+        <form #contactForm="ngForm" (ngSubmit)="submitForm()" aria-label="Contact form" class="contact-form">
+            <div class="form-grid"><label>Your Name<input [(ngModel)]="formData.name" name="name" required type="text"></label><label>Email
+                Address<input [(ngModel)]="formData.email" email name="email" required type="email"></label><label>Phone
+                Number (optional)<input [(ngModel)]="formData.phone" name="phone" type="tel"></label></div>
+            <label class="message-field">Message<textarea [(ngModel)]="formData.message" name="message" required
+                                                          rows="4"></textarea></label>
+            <button [disabled]="contactForm.invalid" class="submit-button"
+                    type="submit">{{ submitted ? 'Message Sent ✓' : 'Leave us a Message →' }}
+            </button>
+        </form>
+    </section>
 
-  <section class="contact-details"><div class="details-inner section-shell"><h2>We are always happy<br>to assist you</h2><div class="detail-card"><h3>Email Address</h3><strong>machavenltd&#64;gmail.com</strong><p>Assistance hours:<br>Monday - Friday 6 am to 8 pm<br>EAT</p></div><div class="detail-card"><h3>Number</h3><strong>+254 (0) 742 949 197</strong><p>Assistance hours:<br>Monday - Friday 6 am to 8 pm<br>EAT</p></div></div></section>
+    <section class="contact-details">
+        <div class="details-inner section-shell"><h2>We are always happy<br>to assist you</h2>
+            <div class="detail-card"><h3>Email Address</h3><strong>machavenltd&#64;gmail.com</strong>
+                <p>Assistance hours:<br>Monday - Friday 6 am to 8 pm<br>EAT</p></div>
+            <div class="detail-card"><h3>Number</h3><strong>+254 (0) 742 949 197</strong>
+                <p>Assistance hours:<br>Monday - Friday 6 am to 8 pm<br>EAT</p></div>
+        </div>
+    </section>
 
-  <section class="newsletter"><div class="newsletter-inner section-shell"><div><h2>Subscribe to our Newsletter</h2><p><b>Stay Ahead of the Curve.</b> Subscribe for the latest marketing insights, industry trends, case studies, and practical strategies to help your brand grow, connect, and lead in the digital space.</p></div><form class="newsletter-form" (submit)="$event.preventDefault()"><input type="email" placeholder="Enter your email" aria-label="Email for newsletter"><button type="submit">Subscribe</button></form></div></section>
+    <section class="newsletter">
+        <div class="newsletter-inner section-shell">
+            <div><h2>Subscribe to our Newsletter</h2>
+                <p><b>Stay Ahead of the Curve.</b> Subscribe for the latest marketing insights, industry trends, case
+                    studies, and practical strategies to help your brand grow, connect, and lead in the digital space.
+                </p></div>
+            <form (submit)="$event.preventDefault()" class="newsletter-form"><input aria-label="Email for newsletter"
+                                                                                    placeholder="Enter your email"
+                                                                                    type="email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
 </main>

@@ -1,17 +1,70 @@
 <main class="about-page">
-  <section class="about-hero"><h1>Built on Experience.<br><em>Driven by Results.</em></h1><a class="pill-button" routerLink="/contact">Schedule a Strategy Call <span>→</span></a><p>Built from proven hospitality experience, Mac Haven creates brands that command attention and marketing<br class="desktop-break"> strategies that deliver measurable business growth. Every project is driven by creativity, backed by data, and focused<br class="desktop-break"> on results.</p></section>
+    <section class="about-hero"><h1>Built on Experience.<br><em>Driven by Results.</em></h1><a class="pill-button"
+                                                                                               routerLink="/contact">Schedule
+        a Strategy Call <svg class="button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p>Built from proven hospitality experience, Mac Haven creates brands that command attention and marketing<br
+                class="desktop-break"> strategies that deliver measurable business growth. Every project is driven by
+            creativity, backed by data, and focused<br class="desktop-break"> on results.</p></section>
 
-  <section class="about-media"><img src="/about/hero.png" alt="Marketing analytics dashboard on a laptop"></section>
+    <section class="about-media"><img alt="Marketing analytics dashboard on a laptop" src="/about/hero.png"></section>
 
-  <section class="differentiators section-shell"><div class="center-heading"><h2>What Sets Us Apart?</h2><p>We don’t just market brands.<br>We understand the strategy, challenges, and opportunities behind their growth.</p></div><div class="feature-grid">@for (feature of differentiators; track feature.number) {<article class="feature-card"><span class="feature-number">{{ feature.number }}</span><h3>{{ feature.title }}</h3><p>{{ feature.description }}</p><a routerLink="/services">Learn more <span>→</span></a></article>}</div></section>
+    <section class="differentiators section-shell">
+        <div class="center-heading"><h2>What Sets Us Apart?</h2>
+            <p>We don’t just market brands.<br>We understand the strategy, challenges, and opportunities behind their
+                growth.</p></div>
+        <div class="feature-grid">@for (feature of differentiators; track feature.number) {
+            <article class="feature-card"><span class="feature-number">{{ feature.number }}</span>
+                <h3>{{ feature.title }}</h3>
+                <p>{{ feature.description }}</p><a routerLink="/services">Learn more <span>→</span></a></article>
+        }</div>
+    </section>
 
-  <section class="metrics"><div class="metrics-inner"><div class="metric-intro">We speak with<br>our powerful<br>statistics</div><div><strong>5+ Years</strong><span>Hands-On Marketing<br>Experience</span></div><div><strong>KES 36M+</strong><span>Revenue Generated Through<br>Digital Growth</span></div><div><strong>2M+</strong><span>Social Media Views Generated<br>Across Platforms</span></div></div></section>
+    <app-metrics-band></app-metrics-band>
 
-  <section class="story section-shell"><div class="story-copy"><h2>Born From Hospitality. Built for Growth.</h2><p>Mac Haven was founded by Mac Gitonga, a marketer with years of hands-on experience transforming hospitality brands through strategy, creativity, and technology spaces.</p><p>From helping startups scale their operations to driving record-breaking growth for hotel and luxury properties, Mac Haven was built on real-world results, not just marketing theory.</p><p>Today, we help ambitious brands grow through data-driven strategies, compelling creativity, and digital experiences designed to create lasting impact.</p></div><img src="/about/info_hero.png" alt="Analytics dashboard showing business growth"></section>
+    <section class="story section-shell">
+        <div class="story-copy"><h2>Born From Hospitality. Built for Growth.</h2>
+            <p>Mac Haven was founded by Mac Gitonga, a marketer with years of hands-on experience transforming
+                hospitality brands through strategy, creativity, and technology spaces.</p>
+            <p>From helping startups scale their operations to driving record-breaking growth for hotel and luxury
+                properties, Mac Haven was built on real-world results, not just marketing theory.</p>
+            <p>Today, we help ambitious brands grow through data-driven strategies, compelling creativity, and digital
+                experiences designed to create lasting impact.</p></div>
+        <img alt="Analytics dashboard showing business growth" src="/about/info_hero.png"></section>
 
-  <section class="principles section-shell"><div class="center-heading"><h2>Mac Haven Difference</h2><p>Built on experience, driven by strategy, and focused on measurable growth. We combine creativity, technology, and data-driven insights to help ambitious brands build stronger identities, reach wider audiences, and achieve lasting impact.</p></div><div class="principle-grid">@for (principle of principles; track principle.number) {<article><span class="feature-number">{{ principle.number }}</span><h3>{{ principle.title }}</h3><p>{{ principle.description }}</p></article>}</div></section>
+    <section class="principles section-shell">
+        <div class="center-heading"><h2>Mac Haven Difference</h2>
+            <p>Built on experience, driven by strategy, and focused on measurable growth. We combine creativity,
+                technology, and data-driven insights to help ambitious brands build stronger identities, reach wider
+                audiences, and achieve lasting impact.</p></div>
+        <div class="principle-grid">@for (principle of principles; track principle.number) {
+            <article><span class="feature-number">{{ principle.number }}</span>
+                <h3>{{ principle.title }}</h3>
+                <p>{{ principle.description }}</p></article>
+        }</div>
+    </section>
 
-  <section class="team-section"><div class="team-heading section-shell"><h2>Meet The Minds Behind<br><em>The Work</em></h2><p>A team of strategists, creatives, and problem-solvers dedicated to building brands that grow.</p></div><div class="team-feature section-shell"><img src="/about/mind_behind_work.jpg" alt="Mac Haven team member"><div><strong>Mac Gitonga</strong><span>Lead Partner</span><p>Mac Haven is led by Mac Gitonga, a self-taught marketer with a background in development and cybersecurity. With years of hands-on experience transforming hospitality brands, Mac brings together strategy, creativity, and technology to help businesses grow.</p><div class="social-row">f&nbsp;&nbsp;◎&nbsp;&nbsp;in&nbsp;&nbsp;x</div></div></div><div class="team-grid section-shell">@for (member of team; track member.name) {<article><div class="team-photo">@if (member.image) {<img [src]="member.image" [alt]="member.name">}</div><h3>{{ member.name }}</h3><span>{{ member.role }}</span><p>Creates digital campaigns, social media strategies, and online experiences that help brands grow.</p><div class="social-row">f&nbsp;&nbsp;◎&nbsp;&nbsp;in</div></article>}</div></section>
+    <section class="team-section">
+        <div class="team-heading section-shell"><h2>Meet The Minds Behind<br><em>The Work</em></h2>
+            <p>A team of strategists, creatives, and problem-solvers dedicated to building brands that grow.</p></div>
+        <div class="team-feature section-shell"><img alt="Mac Haven team member" src="/about/mind_behind_work.jpg">
+            <div><strong>Mac Gitonga</strong><span>Lead Partner</span>
+                <p>Mac Haven is led by Mac Gitonga, a self-taught marketer with a background in development and
+                    cybersecurity. With years of hands-on experience transforming hospitality brands, Mac brings
+                    together strategy, creativity, and technology to help businesses grow.</p>
+                <div class="social-row">f&nbsp;&nbsp;◎&nbsp;&nbsp;in&nbsp;&nbsp;x</div>
+            </div>
+        </div>
+        <div class="team-grid section-shell">@for (member of team; track member.name) {
+            <article>
+                <div class="team-photo">@if (member.image) {
+                    <img [alt]="member.name" [src]="member.image">
+                }</div>
+                <h3>{{ member.name }}</h3><span>{{ member.role }}</span>
+                <p>Creates digital campaigns, social media strategies, and online experiences that help brands grow.</p>
+                <div class="social-row">f&nbsp;&nbsp;◎&nbsp;&nbsp;in</div>
+            </article>
+        }</div>
+    </section>
 
-  <section class="about-cta section-shell"><h2>Ready to work with us?</h2><a class="pill-button" routerLink="/contact">Get Started <span>→</span></a></section>
+    <app-final-cta></app-final-cta>
 </main>

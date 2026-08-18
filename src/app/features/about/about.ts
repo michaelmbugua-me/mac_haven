@@ -1,12 +1,14 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { FinalCtaComponent } from '../../shared/final-cta/final-cta';
+import { MetricsBandComponent } from '../../shared/metrics-band/metrics-band';
 
 interface Feature { number: string; title: string; description: string; }
 
 @Component({
   selector: 'app-about',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, FinalCtaComponent, MetricsBandComponent],
   templateUrl: './about.html',
   styleUrl: './about.css'
 })

@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FaqSectionComponent } from '../../shared/faq-section/faq-section';
+import { FinalCtaComponent } from '../../shared/final-cta/final-cta';
 
 interface ServiceItem { number: string; title: string; description: string; image: string; }
 interface ProcessItem { number: string; title: string; description: string; icon: string; }
@@ -8,7 +9,7 @@ interface ProcessItem { number: string; title: string; description: string; icon
 @Component({
   selector: 'app-services',
   standalone: true,
-  imports: [RouterLink, FaqSectionComponent],
+  imports: [RouterLink, FaqSectionComponent, FinalCtaComponent],
   templateUrl: './services.html',
   styleUrl: './services.css'
 })

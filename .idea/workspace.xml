@@ -16,6 +16,14 @@
       <change afterPath="$PROJECT_DIR$/public/about/info_hero.png" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/public/about/mind_behind_work.jpg" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/public/about/oscar.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/footer/fb.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/footer/insta.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/footer/linkedin.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/footer/twitter.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/general/3a52e4b4a36950329e8f961dba5a2a0972d8bba9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/general/arrow-right.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/general/bordered-arrow-green.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/general/bordered-arrow-white.svg" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/public/services/1.jpg" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/public/services/2.jpg" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/public/services/3.jpg" afterDir="false" />
@@ -29,24 +37,39 @@
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/about-notebook.webp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero.webp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero_bottom.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-56B65I5G.js" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-72E2SO4F.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-AYP2L2OM.js" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-BWBHWSU6.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-M4OZBZPG.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-TLMA4B5Q.js" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-X3GNUQXM.js" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/main-MAP7IIHI.js" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-GA6VGKKH.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-Y7N5YXSC.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/public/about/about-notebook.webp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/public/about/hero.webp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/public/about/hero_bottom.webp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/about/about.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/about/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/about/about.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/home/home.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/home/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/home/home.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/services/services.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/services/services.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/services/services.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/faq-section/faq-section.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/faq-section/faq-section.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/shared/header/header.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/header/header.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles.css" afterDir="false" />
     </list>
@@ -79,61 +102,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.088238616743452E-95" />
-      <entry key="MS500" value="1.9045050591147716E-19" />
-      <entry key="S2" value="3.353284538286341E-5" />
-      <entry key="S5" value="0.024491226439893637" />
-      <entry key="S10" value="0.2211662836310525" />
-      <entry key="S30" value="0.9743817996124496" />
-      <entry key="S60" value="1.7418195693699667" />
-      <entry key="M2" value="4.060695247485304" />
-      <entry key="M5" value="12.476533165016695" />
-      <entry key="M10" value="25.270449561300847" />
-      <entry key="M15" value="39.38266804852529" />
-      <entry key="M30" value="80.277228031306" />
-      <entry key="H1" value="135.7202809942487" />
-      <entry key="H2" value="189.8808256155513" />
-      <entry key="H4" value="235.22040229576507" />
-      <entry key="D1" value="363.4996121559471" />
-      <entry key="W1" value="1851.677588771122" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000070151987877" />
+      <entry key="S60" value="1.0064874844188918" />
+      <entry key="M2" value="1.1979164026547289" />
+      <entry key="M5" value="2.660020328242953" />
+      <entry key="M10" value="4.92572326114956" />
+      <entry key="M15" value="6.6549908869985455" />
+      <entry key="M30" value="10.11945599505879" />
+      <entry key="H1" value="13.589130339195641" />
+      <entry key="H2" value="16.82555401457306" />
+      <entry key="H4" value="31.682367549054806" />
+      <entry key="D1" value="268.0459660858884" />
+      <entry key="W1" value="1787.4612620439123" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000612803595" />
-      <entry key="MS500" value="1.0360964307672995" />
-      <entry key="S2" value="1.435879119768531" />
-      <entry key="S5" value="1.7173753110748755" />
-      <entry key="S10" value="1.8469801125616327" />
-      <entry key="S30" value="1.9461905817491778" />
-      <entry key="S60" value="1.9822744218950115" />
-      <entry key="M2" value="2.1380287511040947" />
-      <entry key="M5" value="3.188649600555507" />
-      <entry key="M10" value="4.930672809740319" />
-      <entry key="M15" value="6.124883039593253" />
-      <entry key="M30" value="8.073223689500264" />
-      <entry key="H1" value="9.626129230451207" />
-      <entry key="H2" value="10.678539032594449" />
-      <entry key="H4" value="11.41098265033535" />
-      <entry key="D1" value="13.724278085763961" />
-      <entry key="W1" value="55.59039714651576" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.4970014431794019E-291" />
+      <entry key="S10" value="3.8691102894327015E-146" />
+      <entry key="S30" value="3.382234406431004E-49" />
+      <entry key="S60" value="5.8156980719695245E-25" />
+      <entry key="M2" value="7.62607243079262E-13" />
+      <entry key="M5" value="1.4220680211854048E-5" />
+      <entry key="M10" value="0.0037710317171636247" />
+      <entry key="M15" value="0.024227398908573995" />
+      <entry key="M30" value="0.1556515306188447" />
+      <entry key="H1" value="0.394579701370778" />
+      <entry key="H2" value="0.6531068467333784" />
+      <entry key="H4" value="1.3445839579436438" />
+      <entry key="D1" value="9.24646541819835" />
+      <entry key="W1" value="52.71727630749784" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.01074642159288924" />
-      <entry key="MS500" value="0.42014635126861827" />
-      <entry key="S2" value="1.1543506668864734" />
-      <entry key="S5" value="1.6002024292874575" />
-      <entry key="S10" value="1.990618702410045" />
-      <entry key="S30" value="2.8929191462112915" />
-      <entry key="S60" value="3.709896240815911" />
-      <entry key="M2" value="6.190868821984192" />
-      <entry key="M5" value="15.659999678365166" />
-      <entry key="M10" value="30.19657397672205" />
-      <entry key="M15" value="45.50305238686161" />
-      <entry key="M30" value="88.34408902868276" />
-      <entry key="H1" value="145.33788636464934" />
-      <entry key="H2" value="200.55166218976356" />
-      <entry key="H4" value="246.62603311205402" />
-      <entry key="D1" value="377.2225670279915" />
-      <entry key="W1" value="1907.2675806954596" />
+      <entry key="MS100" value="0.03125" />
+      <entry key="MS500" value="0.5" />
+      <entry key="S2" value="0.8408964152537146" />
+      <entry key="S5" value="0.9330329915368074" />
+      <entry key="S10" value="0.9659363289248456" />
+      <entry key="S30" value="0.988521000051304" />
+      <entry key="S60" value="1.00071151094309" />
+      <entry key="M2" value="1.1947730382428967" />
+      <entry key="M5" value="2.6560419521179734" />
+      <entry key="M10" value="4.919084861957255" />
+      <entry key="M15" value="6.665606692117331" />
+      <entry key="M30" value="10.261293606482102" />
+      <entry key="H1" value="13.97374751273051" />
+      <entry key="H2" value="17.47263796022658" />
+      <entry key="H4" value="33.023391568808655" />
+      <entry key="D1" value="277.29103536093083" />
+      <entry key="W1" value="1840.1780746583568" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -202,11 +225,11 @@
       <recent name="$PROJECT_DIR$/src/app/shared/scholarship" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/public/general" />
+      <recent name="$PROJECT_DIR$/public" />
+      <recent name="$PROJECT_DIR$/public/footer" />
       <recent name="$PROJECT_DIR$/public/services" />
       <recent name="$PROJECT_DIR$/public/about" />
-      <recent name="$PROJECT_DIR$/public/home" />
-      <recent name="$PROJECT_DIR$/public" />
-      <recent name="$PROJECT_DIR$/public/research" />
     </key>
   </component>
   <component name="RunManager" selected="npm.build">
@@ -240,6 +263,16 @@
       <envs />
       <method v="2" />
     </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
     <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
       <command value="run" />
@@ -255,6 +288,26 @@
       <command value="run" />
       <scripts>
         <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
       </scripts>
       <node-interpreter value="project" />
       <envs />
@@ -330,7 +383,7 @@
       <workItem from="1786547203866" duration="5277000" />
       <workItem from="1786622788526" duration="13761000" />
       <workItem from="1786961810382" duration="5657000" />
-      <workItem from="1786967986413" duration="5762000" />
+      <workItem from="1786967986413" duration="12471000" />
     </task>
     <task id="LOCAL-00001" summary="Add news section with dynamic content and styling">
       <option name="closed" value="true" />

@@ -1,16 +1,25 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { FinalCtaComponent } from '../../shared/final-cta/final-cta';
+import { MetricItem, MetricsBandComponent } from '../../shared/metrics-band/metrics-band';
 
 interface CaseStudy { title: string; client: string; image: string; challenge: string; services: string[]; results: string[]; }
 
 @Component({
   selector: 'app-case-study',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, FinalCtaComponent, MetricsBandComponent],
   templateUrl: './case-study.html',
   styleUrl: './case-study.css'
 })
 export class CaseStudyComponent {
+  readonly metrics: MetricItem[] = [
+    { value: '5+ Years', label: 'Hands-On Marketing\nExperience' },
+    { value: 'KES 36M+', label: 'Revenue Generated Through\nDigital Growth' },
+    { value: '2M+', label: 'Social Media Views\nGenerated Across Platforms' },
+    { value: '5+', label: 'Brands Transformed' }
+  ];
+
   readonly cases: CaseStudy[] = [
     {
       title: 'Scaling a City Hotel Into a Market Leader', client: 'Hotel Sapphire', image: '/home/home_hero.webp',
