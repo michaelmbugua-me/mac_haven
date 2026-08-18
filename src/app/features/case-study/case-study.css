@@ -89,6 +89,12 @@
     gap: 32px;
 }
 
+.trusted > div img {
+    height: 72px;
+    object-fit: contain;
+    width: auto;
+}
+
 .trusted strong {
     align-items: center;
     color: #076b59;
@@ -208,6 +214,11 @@
         gap: 12px 20px;
         justify-content: space-between;
         width: 100%;
+    }
+
+    .trusted > div img {
+        flex: 1 1 25%;
+        height: 64px;
     }
 
     .trusted strong {
