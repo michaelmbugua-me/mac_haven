@@ -1,0 +1,9 @@
+:host { display: block; }
+
+.final-cta { align-items: center; background: linear-gradient(110deg, #004e3c, #087f64); border-radius: 14px; color: #fff; display: flex; justify-content: space-between; margin-bottom: 42px; padding-bottom: 31px; padding-top: 31px; }
+.final-cta h2 { font-size: clamp(28px, 4vw, 80px); font-weight: 600; letter-spacing: -3%; margin: 0; }
+.final-cta .pill-button { background: #fff; color: var(--dark-green) !important; font-size: 16px; gap: 15px; }
+
+@media (max-width: 700px) {
+  .final-cta { align-items: flex-start; flex-direction: column; gap: 25px; }
+}
