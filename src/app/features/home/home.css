@@ -12,9 +12,6 @@
 .hero-actions { align-items: center; display: flex; gap: 34px; justify-content: center; margin-top: 34px; }
 .hero-copy { color: #539583; font-size: 16px; font-weight: 400; letter-spacing: -.015em; line-height: 1.65; margin: 27px auto 0; }
 
-.intro-media { margin: 0 auto; max-width: 1120px; padding: 0 24px; }
-.intro-media img { border-radius: 17px; height: auto; width: 100%; }
-
 .services { padding-bottom: 62px; padding-top: 48px; }
 .section-lead { align-items: start; display: grid; gap: 116px; grid-template-columns: 1fr 1fr; margin-bottom: 34px; }
 .section-lead h2 { font-size: clamp(32px, 4vw, 46px); font-weight: 600; letter-spacing: -3%; line-height: 130%; margin: 0; }

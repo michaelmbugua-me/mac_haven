@@ -52,19 +52,6 @@
     max-width: 894px;
 }
 
-.about-media {
-    margin: 0 auto;
-    max-width: 1120px;
-    padding: 0 24px;
-}
-
-.about-media img {
-    aspect-ratio: 2.55 / 1;
-    border-radius: 16px;
-    object-fit: cover;
-    width: 100%;
-}
-
 .about-page .center-heading {
     margin: 0 auto 32px;
     max-width: 630px;
@@ -109,13 +96,19 @@
     width: 32px;
 }
 
+.feature-icon {
+    display: block;
+    height: 62px;
+    object-fit: contain;
+    width: 83px;
+}
+
 .feature-card h3 {
-    font-size: 12px;
+    font-size: 24px;
     font-weight: 600;
     letter-spacing: -.035em;
     line-height: 1.25;
     margin: 15px 0 9px;
-    max-width: 145px;
 }
 
 .feature-card p, .principle-grid p {
@@ -161,8 +154,7 @@
 
 .story img {
     border-radius: 6px;
-    height: 175px;
-    object-fit: cover;
+    height: auto;
     width: 100%;
 }
 
@@ -200,9 +192,17 @@
 }
 
 .principle-grid h3 {
-    font-size: 10px;
+    font-size: 24px;
     font-weight: 600;
     margin: 11px 0 10px;
+}
+
+.principle-grid .feature-icon {
+    margin: 0 auto;
+}
+
+.principle-grid p {
+    font-size: 14px;
 }
 
 .principle-grid .feature-number {
@@ -216,12 +216,13 @@
 
 .team-heading {
     align-items: start;
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    gap: 40px;
+    grid-template-columns: 1.15fr .85fr;
 }
 
 .team-heading h2 {
-    font-size: clamp(27px, 3.5vw, 42px);
+    font-size: clamp(42px, 5vw, 60px);
     font-weight: 500;
     letter-spacing: -.07em;
     line-height: 1.03;
@@ -234,16 +235,17 @@
 
 .team-heading p {
     color: #579383;
-    font-size: 9px;
+    font-size: 16px;
     line-height: 1.5;
-    margin: 2px 0 0;
-    max-width: 270px;
+    margin: 8px 0 0;
+    /*max-width: 430px;*/
 }
 
 .team-feature {
     border-radius: 9px;
     margin-top: 26px;
-    min-height: 270px;
+    max-height: 573px;
+    min-height: clamp(420px, 48vw, 573px);
     overflow: hidden;
     position: relative;
 }
@@ -256,8 +258,10 @@
 }
 
 .team-feature > img {
-    height: 270px;
+    height: 100%;
+    max-height: 573px;
     object-fit: cover;
+    object-position: center;
     width: 100%;
 }
 
@@ -265,29 +269,45 @@
     bottom: 19px;
     color: #fff;
     left: 22px;
-    max-width: 530px;
+    max-width: 1030px;
     position: absolute;
     z-index: 1;
 }
 
 .team-feature strong, .team-feature span {
     display: block;
-    font-size: 11px;
+    font-size: 28px;
 }
 
 .team-feature span {
-    font-size: 8px;
+    font-size: 18px;
     margin-top: 3px;
 }
 
 .team-feature p {
-    font-size: 8px;
-    line-height: 1.4;
-    margin: 8px 0 5px;
+    font-size: 20px;
+    line-height: 1.45;
+    margin: 18px 0 10px;
 }
 
 .social-row {
-    font-size: 9px;
+    font-size: 20px;
+}
+
+.team-feature .social-row {
+    align-items: center;
+    display: flex;
+    gap: 18px;
+}
+
+.team-feature .social-row a {
+    display: inline-flex;
+}
+
+.team-feature .social-row img {
+    display: block;
+    height: 30px;
+    width: 30px;
 }
 
 .team-grid {
@@ -307,13 +327,14 @@
 .team-photo {
     background: #e7f3ef;
     border-radius: 4px;
-    height: 96px;
+    height: 200px;
+    max-height: 200px;
     overflow: hidden;
 }
 
 .team-photo img {
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     width: 100%;
 }
 
@@ -336,8 +357,21 @@
 }
 
 .team-grid .social-row {
+    align-items: center;
     color: #589283;
-    font-size: 8px;
+    display: flex;
+    gap: 12px;
+}
+
+.team-grid .social-row a {
+    display: inline-flex;
+}
+
+.team-grid .social-row img {
+    display: block;
+    filter: brightness(0) saturate(100%) invert(55%) sepia(12%) saturate(700%) hue-rotate(120deg) brightness(88%) contrast(86%);
+    height: 20px;
+    width: 20px;
 }
 
 @media (max-width: 700px) {
@@ -351,10 +385,6 @@
 
     .about-hero h1 {
         font-size: 39px;
-    }
-
-    .about-media img {
-        aspect-ratio: 1.3 / 1;
     }
 
     .feature-grid {
@@ -373,7 +403,7 @@
     }
 
     .story img {
-        height: 190px;
+        height: auto;
         grid-row: 1;
     }
 
@@ -417,26 +447,41 @@
     .team-grid {
         grid-template-columns: 1fr 1fr;
     }
+
+    .team-feature {
+        min-height: 420px;
+    }
+
+    .team-feature strong {
+        font-size: 24px;
+    }
+
+    .team-feature span {
+        font-size: 16px;
+    }
+
+    .team-feature p {
+        font-size: 16px;
+    }
 }
 
 .team-heading h2 {
-    font-size: clamp(32px, 4vw, 48px);
+    font-size: clamp(42px, 5vw, 60px);
+    font-weight: 600;
     letter-spacing: -.075em;
     line-height: 1.02;
 }
 
-.about-hero p, .story p, .team-heading p {
+.about-hero p, .story p {
     font-size: 14px;
 }
 
 .feature-card h3, .team-feature strong, .team-grid h3 {
-    font-size: 16px;
+    font-size: 24px;
 }
 
-.feature-card p, .feature-card a, .team-feature p, .team-grid p, .team-grid article > span {
+.feature-card p, .feature-card a, .team-grid p, .team-grid article > span {
     font-size: 14px;
 }
 
-.team-feature span {
-    font-size: 12px;
-}
+.section-heading {padding: 0}

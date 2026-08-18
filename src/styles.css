@@ -444,3 +444,15 @@ app-contact {
   font-size: 16px;
   margin: 16px;
 }
+
+.intro-media {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 0 24px;
+}
+
+.intro-media img {
+  border-radius: 17px;
+  height: auto;
+  width: 100%;
+}

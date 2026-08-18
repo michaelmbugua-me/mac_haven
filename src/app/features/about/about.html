@@ -6,14 +6,14 @@
                 class="desktop-break"> strategies that deliver measurable business growth. Every project is driven by
             creativity, backed by data, and focused<br class="desktop-break"> on results.</p></section>
 
-    <section class="about-media"><img alt="Marketing analytics dashboard on a laptop" src="/about/hero.png"></section>
+    <section class="intro-media"><img alt="Marketing analytics dashboard on a laptop" src="/about/hero.png"></section>
 
     <section class="differentiators section-shell">
         <div class="center-heading"><h2>What Sets Us Apart?</h2>
             <p>We don’t just market brands.<br>We understand the strategy, challenges, and opportunities behind their
                 growth.</p></div>
         <div class="feature-grid">@for (feature of differentiators; track feature.number) {
-            <article class="feature-card"><span class="feature-number">{{ feature.number }}</span>
+            <article class="feature-card"><img class="feature-icon" [src]="feature.icon" [alt]="feature.title + ' icon'">
                 <h3>{{ feature.title }}</h3>
                 <p>{{ feature.description }}</p><a routerLink="/services">Learn more <span>→</span></a></article>
         }</div>
@@ -37,7 +37,7 @@
                 technology, and data-driven insights to help ambitious brands build stronger identities, reach wider
                 audiences, and achieve lasting impact.</p></div>
         <div class="principle-grid">@for (principle of principles; track principle.number) {
-            <article><span class="feature-number">{{ principle.number }}</span>
+            <article><img class="feature-icon" [src]="principle.icon" [alt]="principle.title + ' icon'">
                 <h3>{{ principle.title }}</h3>
                 <p>{{ principle.description }}</p></article>
         }</div>
@@ -51,7 +51,12 @@
                 <p>Mac Haven is led by Mac Gitonga, a self-taught marketer with a background in development and
                     cybersecurity. With years of hands-on experience transforming hospitality brands, Mac brings
                     together strategy, creativity, and technology to help businesses grow.</p>
-                <div class="social-row">f&nbsp;&nbsp;◎&nbsp;&nbsp;in&nbsp;&nbsp;x</div>
+                <div aria-label="Mac Gitonga social links" class="social-row">
+                    <a aria-label="Facebook" href="#"><img src="/about/facebook-f.svg" alt=""></a>
+                    <a aria-label="Twitter" href="#"><img src="/about/twitter.svg" alt=""></a>
+                    <a aria-label="Dribbble" href="#"><img src="/about/dribbble.svg" alt=""></a>
+                    <a aria-label="GitHub" href="#"><img src="/about/github.svg" alt=""></a>
+                </div>
             </div>
         </div>
         <div class="team-grid section-shell">@for (member of team; track member.name) {
@@ -61,7 +66,12 @@
                 }</div>
                 <h3>{{ member.name }}</h3><span>{{ member.role }}</span>
                 <p>Creates digital campaigns, social media strategies, and online experiences that help brands grow.</p>
-                <div class="social-row">f&nbsp;&nbsp;◎&nbsp;&nbsp;in</div>
+                <div class="social-row py-2">
+                    <a aria-label="Facebook" href="#"><img src="/about/facebook-f.svg" alt=""></a>
+                    <a aria-label="Twitter" href="#"><img src="/about/twitter.svg" alt=""></a>
+                    <a aria-label="Dribbble" href="#"><img src="/about/dribbble.svg" alt=""></a>
+                    <a aria-label="GitHub" href="#"><img src="/about/github.svg" alt=""></a>
+                </div>
             </article>
         }</div>
     </section>

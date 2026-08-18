@@ -1,11 +1,49 @@
 <main class="case-page">
-  <section class="case-hero section-shell"><div><h1>Real challenges.<br>Smart strategies.<br><em>Measurable growth.</em></h1><p>Every project tells a story of ambition, strategy, and transformation. Explore how Mac Haven has helped brands increase revenue, strengthen their digital presence, launch new ventures, and create lasting impact through marketing that delivers.</p><div class="hero-actions"><a class="pill-button" routerLink="/contact">Schedule Call <svg class="button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="text-link" routerLink="/case-study">View Case Study</a></div></div><img src="/home/internet.webp" alt="Business analytics dashboard"></section>
+    <section class="case-hero section-shell">
+        <div><h1>Real challenges.<br>Smart strategies.<br><em>Measurable growth.</em></h1>
+            <p>Every project tells a story of ambition, strategy, and transformation. Explore how Mac Haven has helped
+                brands increase revenue, strengthen their digital presence, launch new ventures, and create lasting
+                impact through marketing that delivers.</p>
+            <div class="hero-actions"><a class="pill-button" routerLink="/contact">Schedule Call
+                <svg aria-hidden="true" class="button-arrow" fill="none" viewBox="0 0 24 24">
+                    <path d="M5 12H19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                          stroke-width="2"/>
+                    <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                          stroke-width="2"/>
+                </svg>
+            </a><a class="text-link" routerLink="/case-study">View Case Study</a></div>
+        </div>
+        <img alt="Business analytics dashboard" src="/case-study/hero.jpg"></section>
 
-  <section class="trusted section-shell"><p>Trusted by the world's<br>biggest brands</p><div><strong>◆ <small>HOTEL<br>SAPPHIRE</small></strong><strong>〽 <small>MIRA HEIGHTS<br>SUITES</small></strong><strong>◉ <small>MOMBASA<br>RESORT</small></strong><strong>▰ <small>MOMBASA<br>TOURISM COUNCIL</small></strong><strong>Salt<span>&amp;</span>bush</strong></div></section>
+    <section class="trusted section-shell"><p>Trusted by the world's<br>biggest brands</p>
+        <div><strong>◆ <small>HOTEL<br>SAPPHIRE</small></strong><strong>〽 <small>MIRA HEIGHTS<br>SUITES</small></strong><strong>◉
+            <small>MOMBASA<br>RESORT</small></strong><strong>▰ <small>MOMBASA<br>TOURISM
+            COUNCIL</small></strong><strong>Salt<span>&amp;</span>bush</strong></div>
+    </section>
 
-  <app-metrics-band [items]="metrics"></app-metrics-band>
+    <app-metrics-band [items]="metrics"></app-metrics-band>
 
-  <section class="case-list section-shell">@for (study of cases; track study.client) {<article class="case-item"><div class="case-title"><h2>{{ study.title }}</h2><img [src]="study.image" [alt]="study.client"></div><div class="case-detail"><p><b>The Challenge</b>{{ study.challenge }}</p><p><b>Our Solution</b><span class="bullet-list">@for (service of study.services; track service) {<span>• {{ service }}</span>}</span></p><p><b>Results</b><span class="bullet-list results">@for (result of study.results; track result) {<span>✓ {{ result }}</span>}</span></p><div class="case-actions"><a class="pill-button" routerLink="/contact">Schedule Call <svg class="button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="text-link" routerLink="/case-study">Read Full Case Study</a></div></div></article>}</section>
+    <section class="case-list section-shell">@for (study of cases; track study.client) {
+        <article class="case-item">
+            <div class="case-title"><h2>{{ study.title }}</h2><img [alt]="study.client" [src]="study.image"></div>
+            <div class="case-detail"><p><b>The Challenge</b>{{ study.challenge }}</p>
+                <p><b>Our Solution</b><span class="bullet-list">@for (service of study.services; track service) {
+                    <span>• {{ service }}</span>
+                }</span></p>
+                <p><b>Results</b><span class="bullet-list results">@for (result of study.results; track result) {
+                    <span>✓ {{ result }}</span>
+                }</span></p>
+                <div class="case-actions"><a class="pill-button" routerLink="/contact">Schedule Call
+                    <svg aria-hidden="true" class="button-arrow" fill="none" viewBox="0 0 24 24">
+                        <path d="M5 12H19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                              stroke-width="2"/>
+                        <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                              stroke-width="2"/>
+                    </svg>
+                </a><a class="text-link" routerLink="/case-study">Read Full Case Study</a></div>
+            </div>
+        </article>
+    }</section>
 
-  <app-final-cta title="Ready to Become Our Next Success Story?"></app-final-cta>
+    <app-final-cta title="Ready to Become Our Next Success Story?"></app-final-cta>
 </main>

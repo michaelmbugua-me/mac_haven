@@ -24,10 +24,10 @@ export class ServicesComponent {
   ];
 
   readonly process: ProcessItem[] = [
-    { number: '01', title: 'Discover', description: 'We take time to understand your business, audience, challenges, competitors, and objectives.', icon: '♧' },
-    { number: '02', title: 'Strategize', description: 'Using insights and data, we build a tailored marketing roadmap aligned with your goals.', icon: '⌘' },
-    { number: '03', title: 'Create', description: 'Our team develops compelling content, engaging campaigns, and digital experiences that bring your brand to life.', icon: '▣' },
-    { number: '04', title: 'Launch', description: 'We execute with precision across the right platforms, ensuring every campaign reaches the right audience.', icon: '▱' }
+    { number: '01', title: 'Discover', description: 'We take time to understand your business, audience, challenges, competitors, and objectives.', icon: '/services/Icon1.svg' },
+    { number: '02', title: 'Strategize', description: 'Using insights and data, we build a tailored marketing roadmap aligned with your goals.', icon: '/services/Icon2.svg' },
+    { number: '03', title: 'Create', description: 'Our team develops compelling content, engaging campaigns, and digital experiences that bring your brand to life.', icon: '/services/Icon3.svg' },
+    { number: '04', title: 'Launch', description: 'We execute with precision across the right platforms, ensuring every campaign reaches the right audience.', icon: '/services/Icon4.svg' }
   ];
 
 }

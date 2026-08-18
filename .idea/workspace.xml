@@ -10,67 +10,58 @@
     <option name="selectedModelId" value="gpt-5-mini" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a94f3214-67b7-4786-afb6-60fc5248bff3" name="Changes" comment="Add news section with dynamic content and styling">
-      <change afterPath="$PROJECT_DIR$/public/about/alex.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/about/hero.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/about/info_hero.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/about/mind_behind_work.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/about/oscar.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/footer/fb.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/footer/insta.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/footer/linkedin.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/footer/twitter.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/general/3a52e4b4a36950329e8f961dba5a2a0972d8bba9.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/general/arrow-right.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/general/bordered-arrow-green.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/general/bordered-arrow-white.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/hero.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/public/services/what_to_expect.jpg" afterDir="false" />
+    <list default="true" id="a94f3214-67b7-4786-afb6-60fc5248bff3" name="Changes" comment="Cleanup One">
+      <change afterPath="$PROJECT_DIR$/public/about/1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/6.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/Finance mode.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/Remove red eye.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/Timeline.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/dribbble.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/facebook-f.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/github.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/metric-contour.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/about/twitter.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/case-study/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/case-study/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/case-study/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/case-study/hero.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/services/Icon1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/services/Icon2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/services/Icon3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/services/Icon4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/services/expectation_marker.svg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/about-notebook.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/about/hero_bottom.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-56B65I5G.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-72E2SO4F.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-AYP2L2OM.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-BWBHWSU6.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-M4OZBZPG.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-TLMA4B5Q.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-X3GNUQXM.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-KXCM6L7A.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-LT2OGF7A.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-MVF5ES66.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-OAR62NKW.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-PEPSXGLQ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-QGKX736N.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-RYEHCXCM.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-UWZ4LM4P.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-YK5FFRRB.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/chunk-ZPWV432L.js" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/dist/lukenya_uni/browser/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/main-MAP7IIHI.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-GA6VGKKH.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-Y7N5YXSC.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/about/about-notebook.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/about/hero.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/about/hero_bottom.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/main-652SMLA3.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/lukenya_uni/browser/styles-TAKRKBR4.css" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/about/about.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/about/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/about/about.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/about/about.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/case-study/case-study.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/case-study/case-study.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/contact/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/contact/contact.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/home/home.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/features/home/home.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/home/home.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/services/services.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/services/services.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/features/services/services.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/features/services/services.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/shared/faq-section/faq-section.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/faq-section/faq-section.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/shared/footer/footer.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/footer/footer.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/shared/header/header.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/header/header.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/final-cta/final-cta.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/final-cta/final-cta.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/metrics-band/metrics-band.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/metrics-band/metrics-band.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/metrics-band/metrics-band.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/metrics-band/metrics-band.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/shared/metrics-band/metrics-band.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/shared/metrics-band/metrics-band.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -104,59 +95,59 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000070151987877" />
-      <entry key="S60" value="1.0064874844188918" />
-      <entry key="M2" value="1.1979164026547289" />
-      <entry key="M5" value="2.660020328242953" />
-      <entry key="M10" value="4.92572326114956" />
-      <entry key="M15" value="6.6549908869985455" />
-      <entry key="M30" value="10.11945599505879" />
-      <entry key="H1" value="13.589130339195641" />
-      <entry key="H2" value="16.82555401457306" />
-      <entry key="H4" value="31.682367549054806" />
-      <entry key="D1" value="268.0459660858884" />
-      <entry key="W1" value="1787.4612620439123" />
+      <entry key="S2" value="1.0000013146632871" />
+      <entry key="S5" value="1.0047332765141883" />
+      <entry key="S10" value="1.0837898610373269" />
+      <entry key="S30" value="1.690343499465647" />
+      <entry key="S60" value="2.333982239426386" />
+      <entry key="M2" value="3.25727046488595" />
+      <entry key="M5" value="5.67813468167575" />
+      <entry key="M10" value="8.623197547390651" />
+      <entry key="M15" value="10.507363455156948" />
+      <entry key="M30" value="13.566808433849433" />
+      <entry key="H1" value="18.350024161084313" />
+      <entry key="H2" value="29.65373268147919" />
+      <entry key="H4" value="51.13852916349814" />
+      <entry key="D1" value="287.6648559311247" />
+      <entry key="W1" value="1810.872239288342" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.4970014431794019E-291" />
-      <entry key="S10" value="3.8691102894327015E-146" />
-      <entry key="S30" value="3.382234406431004E-49" />
-      <entry key="S60" value="5.8156980719695245E-25" />
-      <entry key="M2" value="7.62607243079262E-13" />
-      <entry key="M5" value="1.4220680211854048E-5" />
-      <entry key="M10" value="0.0037710317171636247" />
-      <entry key="M15" value="0.024227398908573995" />
-      <entry key="M30" value="0.1556515306188447" />
-      <entry key="H1" value="0.394579701370778" />
-      <entry key="H2" value="0.6531068467333784" />
-      <entry key="H4" value="1.3445839579436438" />
-      <entry key="D1" value="9.24646541819835" />
-      <entry key="W1" value="52.71727630749784" />
+      <entry key="MS100" value="2.1662451748433564E-39" />
+      <entry key="MS500" value="1.9545051983976202E-8" />
+      <entry key="S2" value="0.017349790295285123" />
+      <entry key="S5" value="0.2950084473169334" />
+      <entry key="S10" value="0.7661594455269823" />
+      <entry key="S30" value="1.451703275877736" />
+      <entry key="S60" value="1.703821232181814" />
+      <entry key="M2" value="1.8490630547585676" />
+      <entry key="M5" value="2.106023785521239" />
+      <entry key="M10" value="2.654782403425266" />
+      <entry key="M15" value="3.0906784287390967" />
+      <entry key="M30" value="3.8306262637121113" />
+      <entry key="H1" value="4.607667265293716" />
+      <entry key="H2" value="5.656462522371136" />
+      <entry key="H4" value="7.028136706858545" />
+      <entry key="D1" value="15.704688736198808" />
+      <entry key="W1" value="59.61265979103274" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.03125" />
-      <entry key="MS500" value="0.5" />
-      <entry key="S2" value="0.8408964152537146" />
-      <entry key="S5" value="0.9330329915368074" />
-      <entry key="S10" value="0.9659363289248456" />
-      <entry key="S30" value="0.988521000051304" />
-      <entry key="S60" value="1.00071151094309" />
-      <entry key="M2" value="1.1947730382428967" />
-      <entry key="M5" value="2.6560419521179734" />
-      <entry key="M10" value="4.919084861957255" />
-      <entry key="M15" value="6.665606692117331" />
-      <entry key="M30" value="10.261293606482102" />
-      <entry key="H1" value="13.97374751273051" />
-      <entry key="H2" value="17.47263796022658" />
-      <entry key="H4" value="33.023391568808655" />
-      <entry key="D1" value="277.29103536093083" />
-      <entry key="W1" value="1840.1780746583568" />
+      <entry key="MS100" value="0.0647040577400861" />
+      <entry key="MS500" value="0.5783440931140219" />
+      <entry key="S2" value="0.8790854022405792" />
+      <entry key="S5" value="1.1458895342547224" />
+      <entry key="S10" value="1.6658497495371292" />
+      <entry key="S30" value="3.0077034463856815" />
+      <entry key="S60" value="3.952368894121441" />
+      <entry key="M2" value="5.057245848523882" />
+      <entry key="M5" value="7.759355410878576" />
+      <entry key="M10" value="11.261613429987191" />
+      <entry key="M15" value="13.585370922150524" />
+      <entry key="M30" value="17.389524849274487" />
+      <entry key="H1" value="22.951459556713758" />
+      <entry key="H2" value="35.30389875245992" />
+      <entry key="H4" value="58.16119637401783" />
+      <entry key="D1" value="303.36734273485547" />
+      <entry key="W1" value="1870.484292244167" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -225,11 +216,11 @@
       <recent name="$PROJECT_DIR$/src/app/shared/scholarship" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/public/general" />
-      <recent name="$PROJECT_DIR$/public" />
-      <recent name="$PROJECT_DIR$/public/footer" />
+      <recent name="$PROJECT_DIR$/public/case-study" />
       <recent name="$PROJECT_DIR$/public/services" />
       <recent name="$PROJECT_DIR$/public/about" />
+      <recent name="$PROJECT_DIR$/public/general" />
+      <recent name="$PROJECT_DIR$/public" />
     </key>
   </component>
   <component name="RunManager" selected="npm.build">
@@ -273,6 +264,56 @@
       <envs />
       <method v="2" />
     </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
     <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
       <command value="run" />
@@ -298,6 +339,26 @@
       <command value="run" />
       <scripts>
         <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="firebase:deploy" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="firebase:deploy" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
       </scripts>
       <node-interpreter value="project" />
       <envs />
@@ -383,7 +444,7 @@
       <workItem from="1786547203866" duration="5277000" />
       <workItem from="1786622788526" duration="13761000" />
       <workItem from="1786961810382" duration="5657000" />
-      <workItem from="1786967986413" duration="12471000" />
+      <workItem from="1786967986413" duration="22334000" />
     </task>
     <task id="LOCAL-00001" summary="Add news section with dynamic content and styling">
       <option name="closed" value="true" />
@@ -401,7 +462,15 @@
       <option name="project" value="LOCAL" />
       <updated>1786971084193</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Cleanup One">
+      <option name="closed" value="true" />
+      <created>1787036848030</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1787036848030</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -409,6 +478,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add news section with dynamic content and styling" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add news section with dynamic content and styling" />
+    <MESSAGE value="Cleanup One" />
+    <option name="LAST_COMMIT_MESSAGE" value="Cleanup One" />
   </component>
 </project>

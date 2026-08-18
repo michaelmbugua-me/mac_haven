@@ -1,13 +1,19 @@
 <main class="services-page">
     <section class="services-hero"><h1>Services Built for Growth</h1><a class="pill-button" routerLink="/contact">Schedule
-        a Strategy Call <svg class="button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        a Strategy Call
+        <svg aria-hidden="true" class="button-arrow" fill="none" viewBox="0 0 24 24">
+            <path d="M5 12H19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="2"/>
+        </svg>
+    </a>
         <p>From strategy to execution, Mac Haven delivers end-to-end marketing solutions designed to strengthen brands,
             increase visibility, and drive<br class="desktop-break"> measurable business results. We combine creative
             thinking, data-driven insights, and digital expertise to help businesses build meaningful<br
                     class="desktop-break"> connections, attract the right audiences, and achieve sustainable growth.</p>
     </section>
 
-    <section class="services-media"><img alt="Business partners shaking hands" src="/services/hero.jpg"></section>
+    <section class="intro-media"><img alt="Business partners shaking hands" src="/services/hero.jpg"></section>
 
     <section class="service-offerings section-shell">
         <div class="section-intro"><h2>Strategic solutions designed to<br>move brands forward.</h2>
@@ -30,7 +36,7 @@
                 to deliver tailored marketing solutions that build stronger brands, engage audiences, and create
                 measurable growth.</p></div>
         <div class="process-grid">@for (item of process; track item.number) {
-            <article><span class="process-icon">{{ item.icon }}</span>
+            <article><img [alt]="item.title + ' icon'" [src]="item.icon" class="process-icon">
                 <h3>{{ item.number }} — {{ item.title }}</h3>
                 <p>{{ item.description }}</p></article>
         }</div>
